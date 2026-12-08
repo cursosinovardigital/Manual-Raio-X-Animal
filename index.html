@@ -1,740 +1,281 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-<meta charset="UTF-8">
-<title>Manual Raio-X Animal</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manual Raio-X Animal: Cães & Gatos + Protocolo Anti-Fogos</title>
+<meta name="description" content="Entenda, eduque e acalme seu cão ou gato sem gritos nem castigos. Manual em PDF com 29 páginas e o Protocolo Anti-Fogos de 14 Dias.">
+<meta property="og:title" content="Manual Raio-X Animal: Cães & Gatos + Protocolo Anti-Fogos">
+<meta property="og:description" content="Entenda, eduque e acalme seu cão ou gato sem gritos nem castigos.">
+<meta property="og:image" content="capa-ebook.jpg">
+<meta name="theme-color" content="#0E4A5A">
+<script>document.documentElement.className='js'</script>
+<link rel="icon" href="avatar.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
-@page { size: A4; margin: 0; }
-:root {
-  --petroleo: #0E4A5A; --petroleo2: #136476; --ambar: #F2B230; --ambar-claro: #FDF1D6;
-  --creme: #FAF8F3; --texto: #1F2A30; --cinza: #5C6B72; --vermelho: #C8463D; --vermelho-claro: #FBE6E3;
-  --azul-claro: #E3F0F2;
+:root{--pet:#0E4A5A;--pet2:#082c36;--amb:#F2B230;--amb2:#FDF1D6;--creme:#FAF8F3;--txt:#1d3a42;--cinza:#5d7177;--verm:#C8463D}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Nunito,system-ui,sans-serif;color:var(--txt);background:var(--creme);line-height:1.55;-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;display:block}
+h1,h2,h3{font-family:"Baloo 2",Nunito,sans-serif;line-height:1.12;font-weight:800}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+
+/* ---------- botão ---------- */
+.cta{position:relative;overflow:hidden;display:block;width:100%;max-width:440px;margin:0 auto;padding:18px 22px;border-radius:999px;background:var(--amb);color:#2a1d00;text-align:center;text-decoration:none;font-family:"Baloo 2",sans-serif;font-weight:800;font-size:clamp(1rem,4.7vw,1.2rem);letter-spacing:.01em;white-space:nowrap;box-shadow:0 6px 0 #c98d12,0 14px 28px rgba(242,178,48,.35);transition:transform .15s,box-shadow .15s}
+.cta:hover{transform:translateY(-2px)}
+.cta:active{transform:translateY(4px);box-shadow:0 2px 0 #c98d12,0 6px 14px rgba(242,178,48,.3)}
+.cta::after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.65),transparent);transform:skewX(-20deg);animation:brilho 3.6s ease-in-out infinite}
+@keyframes brilho{0%,60%{left:-60%}100%{left:130%}}
+.cta small{display:block;font-family:Nunito,sans-serif;font-weight:600;font-size:.78rem;opacity:.75;letter-spacing:0}
+
+/* ---------- hero ---------- */
+.hero{position:relative;overflow:hidden;background:radial-gradient(120% 80% at 50% 0%,#14657a 0%,var(--pet) 45%,var(--pet2) 100%);color:#fff;padding:26px 0 56px;text-align:center}
+.estrelas{position:absolute;inset:0;pointer-events:none}
+.estrelas i{position:absolute;width:6px;height:6px;border-radius:50%;background:#fff;box-shadow:0 0 10px 2px rgba(255,236,170,.9);animation:pisca 3s ease-in-out infinite}
+@keyframes pisca{0%,100%{opacity:.15;transform:scale(.6)}50%{opacity:1;transform:scale(1.15)}}
+.selo-topo{display:inline-flex;align-items:center;gap:10px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:6px 16px 6px 6px;font-size:.72rem;font-weight:800;letter-spacing:.12em}
+.selo-topo img{width:30px;height:30px;border-radius:50%;border:2px solid var(--amb)}
+.hero h1{font-size:clamp(1.9rem,7.4vw,3.3rem);margin:18px auto 12px;max-width:820px}
+.hero h1 em{font-style:normal;color:var(--amb)}
+.hero .sub{max-width:620px;margin:0 auto 6px;font-size:1.05rem;color:#d9ecef}
+.hero .sub b{color:#fff}
+.palco{position:relative;width:min(230px,60vw);margin:24px auto 30px;aspect-ratio:600/848}
+@media(min-width:760px){.palco{width:300px;margin:34px auto 40px}}
+.anel{position:absolute;left:50%;top:50%;width:150%;aspect-ratio:1;transform:translate(-50%,-50%);pointer-events:none}
+.anel svg{width:100%;height:100%;animation:gira 40s linear infinite}
+.anel.b svg{animation-duration:26s;animation-direction:reverse}
+@keyframes gira{to{transform:rotate(360deg)}}
+.livro{position:relative;border-radius:6px 12px 12px 6px;box-shadow:-8px 0 0 -2px #06232b inset,0 24px 50px rgba(0,0,0,.45),0 0 0 4px rgba(242,178,48,.35);animation:flutua 5s ease-in-out infinite}
+.livro img{border-radius:6px 12px 12px 6px}
+@keyframes flutua{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-12px) rotate(1deg)}}
+.carimbo{position:absolute;right:-40px;bottom:-22px;width:100px;height:100px}
+.carimbo svg{position:absolute;inset:0;width:100%;height:100%;animation:gira 18s linear infinite}
+.carimbo img{position:absolute;left:20%;top:20%;width:60%;height:60%;border-radius:50%;border:3px solid var(--amb);object-fit:cover}
+.garantias-mini{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 18px;margin-top:16px;font-size:.85rem;color:#cfe3e7}
+
+/* ---------- seções ---------- */
+section.bloco{padding:60px 0}
+.rot{display:inline-block;background:var(--amb2);color:#8a5a00;font-weight:800;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;border-radius:999px;padding:5px 14px;margin-bottom:12px}
+.titulo{text-align:center;max-width:720px;margin:0 auto 32px}
+.titulo h2{font-size:clamp(1.6rem,5.6vw,2.4rem);color:var(--pet)}
+.titulo p{color:var(--cinza);margin-top:8px}
+
+.dores{display:grid;gap:14px}
+.dor{display:flex;gap:14px;align-items:flex-start;background:#fff;border-radius:18px;padding:16px 18px;border:1px solid #ebe5d8;box-shadow:0 4px 14px rgba(14,74,90,.06)}
+.dor .ic{flex:0 0 46px;height:46px;border-radius:14px;background:var(--amb2);display:grid;place-items:center;font-size:1.5rem}
+.dor b{display:block;color:var(--pet);font-size:1.05rem}
+.dor span{color:var(--cinza);font-size:.95rem}
+.ponte{margin:28px auto 0;max-width:640px;text-align:center;font-size:1.08rem}
+.ponte b{color:var(--pet)}
+
+.cenas{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:0 auto 34px;max-width:860px}
+.cenas figure{position:relative;border-radius:18px;overflow:hidden;border:3px solid #fff;box-shadow:0 8px 20px rgba(14,74,90,.15);transition:transform .25s}
+.cenas figure:nth-child(1){transform:rotate(-2deg)}
+.cenas figure:nth-child(3){transform:rotate(2deg)}
+.cenas figure:hover{transform:rotate(0) scale(1.03)}
+.cenas figcaption{position:absolute;left:8px;bottom:8px;background:rgba(8,44,54,.82);color:#fff;font-size:.7rem;font-weight:800;padding:3px 9px;border-radius:999px}
+
+.modulos{display:grid;gap:14px;max-width:760px;margin:0 auto}
+.mod{display:flex;gap:16px;align-items:flex-start;background:#fff;border-radius:20px;padding:18px;border-left:6px solid var(--pet);box-shadow:0 4px 14px rgba(14,74,90,.07)}
+.mod .n{flex:0 0 52px;height:52px;border-radius:50%;background:var(--pet);color:var(--amb);display:grid;place-items:center;font-family:"Baloo 2",sans-serif;font-weight:800;font-size:1.35rem}
+.mod h3{font-size:1.15rem;color:var(--pet)}
+.mod p{color:var(--cinza);font-size:.95rem}
+.mod.destaque{border-left-color:var(--amb);background:linear-gradient(90deg,#fffaf0,#fff)}
+.mod.destaque .n{background:var(--amb);color:#2a1d00}
+.tag-novo{display:inline-block;margin-left:6px;background:var(--verm);color:#fff;font-size:.65rem;font-weight:800;letter-spacing:.08em;padding:2px 8px;border-radius:999px;vertical-align:middle}
+.cta-meio{margin-top:34px}
+
+/* ---------- oferta ---------- */
+.oferta{background:linear-gradient(170deg,var(--pet),var(--pet2));color:#fff;position:relative;overflow:hidden}
+.oferta .titulo h2{color:#fff}
+.oferta .titulo p{color:#cfe3e7}
+.caixa .cta{font-size:clamp(.95rem,4.3vw,1.2rem);padding:16px 14px}
+.caixa{position:relative;max-width:520px;margin:76px auto 0;background:#fff;color:var(--txt);border-radius:26px;padding:28px 24px 26px;box-shadow:0 24px 60px rgba(0,0,0,.35);border:3px solid var(--amb)}
+.caixa .capinha{width:92px;margin:-74px auto 12px;border-radius:4px 8px 8px 4px;box-shadow:0 10px 24px rgba(0,0,0,.35);transform:rotate(-4deg)}
+.caixa h3{text-align:center;color:var(--pet);font-size:1.3rem;margin-bottom:14px}
+.lista{list-style:none;display:grid;gap:9px;margin-bottom:20px}
+.lista li{display:flex;gap:10px;font-size:.97rem}
+.lista li::before{content:"✓";flex:0 0 22px;height:22px;border-radius:50%;background:var(--pet);color:var(--amb);font-weight:800;font-size:.8rem;display:grid;place-items:center;margin-top:1px}
+.preco{text-align:center;margin:6px 0 18px}
+.preco .de{font-size:.9rem;color:var(--cinza)}
+.preco .valor{font-family:"Baloo 2",sans-serif;font-weight:800;font-size:3.4rem;line-height:1;color:var(--pet)}
+.preco .valor sup{font-size:1.3rem;vertical-align:top;position:relative;top:.55em;margin-right:2px}
+.preco .forma{font-size:.9rem;color:var(--cinza)}
+.garantia{display:flex;gap:14px;align-items:center;max-width:520px;margin:22px auto 0;background:rgba(255,255,255,.07);border:1px dashed rgba(242,178,48,.7);border-radius:20px;padding:16px 18px}
+.garantia .sel{flex:0 0 74px;height:74px;border-radius:50%;background:var(--amb);color:#2a1d00;display:grid;place-items:center;text-align:center;font-family:"Baloo 2",sans-serif;font-weight:800;line-height:.95;font-size:.78rem;box-shadow:0 0 0 5px rgba(242,178,48,.25)}
+.garantia .sel b{display:block;font-size:1.8rem}
+.garantia p{font-size:.92rem;color:#dcebee}
+.garantia p b{color:#fff}
+
+.faq{max-width:720px;margin:0 auto;display:grid;gap:10px}
+.faq details{background:#fff;border-radius:16px;border:1px solid #ebe5d8;padding:14px 18px}
+.faq summary{cursor:pointer;font-weight:800;color:var(--pet);list-style:none;display:flex;justify-content:space-between;gap:10px}
+.faq summary::after{content:"+";font-size:1.3rem;line-height:1;color:var(--amb)}
+.faq details[open] summary::after{content:"–"}
+.faq p{margin-top:8px;color:var(--cinza);font-size:.95rem}
+
+footer{background:var(--pet2);color:#a9cbd1;font-size:.82rem;padding:28px 0 90px;text-align:center}
+footer p+p{margin-top:8px}
+footer b{color:#fff}
+
+/* barra fixa no celular */
+.barra{position:fixed;left:0;right:0;bottom:0;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(8,44,54,.94);backdrop-filter:blur(6px);transform:translateY(110%);transition:transform .3s;z-index:9}
+.barra.on{transform:none}
+.barra .cta{padding:13px 18px;font-size:1.02rem;box-shadow:0 4px 0 #c98d12}
+
+/* entrada suave (só esconde se o JS estiver ativo) */
+.js .surge{opacity:0;transform:translateY(18px);transition:opacity .6s,transform .6s}
+.js .surge.vis{opacity:1;transform:none}
+@media(max-width:420px){.selo-topo{font-size:.62rem;letter-spacing:.07em;padding-right:12px}}
+
+@media(min-width:760px){
+  .hero{padding:34px 0 80px}
+  .dores{grid-template-columns:1fr 1fr}
+  .barra{display:none}
+  footer{padding-bottom:28px}
 }
-* { box-sizing: border-box; margin: 0; padding: 0; }
-html, body { background: #d9dcdd; }
-body { font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif; color: var(--texto); font-size: 10.6pt; line-height: 1.42; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
-.page { width: 210mm; height: 297mm; background: var(--creme); margin: 8mm auto; position: relative; overflow: hidden; page-break-after: always; break-after: page; padding: 20mm 16mm 17mm; }
-@media print { html, body { background: none; } .page { margin: 0; } }
-.topo { position: absolute; top: 0; left: 0; right: 0; height: 11mm; background: var(--petroleo); color: #fff; display: flex; align-items: center; justify-content: space-between; padding: 0 16mm; font-size: 8pt; letter-spacing: .08em; text-transform: uppercase; }
-.topo b { color: var(--ambar); font-weight: 700; }
-.rodape { position: absolute; bottom: 6mm; left: 16mm; right: 16mm; display: flex; justify-content: space-between; font-size: 7.5pt; color: var(--cinza); border-top: 1px solid #e2ded4; padding-top: 2mm; }
-.rodape .n { font-weight: 700; color: var(--petroleo); }
-h1 { font-family: "Segoe UI Black", "Segoe UI", Arial, sans-serif; font-weight: 900; color: var(--petroleo); font-size: 21pt; line-height: 1.12; margin-bottom: 2mm; }
-h1 .tag { display: block; font-family: "Segoe UI", Arial; font-size: 8.5pt; font-weight: 700; color: var(--ambar); letter-spacing: .12em; text-transform: uppercase; margin-bottom: 1.5mm; }
-.lead { font-size: 11.2pt; color: var(--cinza); margin-bottom: 4mm; }
-h2 { font-size: 12pt; color: var(--petroleo); margin: 3.5mm 0 1.5mm; font-weight: 800; }
-p { margin-bottom: 2mm; }
-ul, ol { margin: 0 0 2.5mm 5mm; }
-li { margin-bottom: 1mm; padding-left: 1mm; }
-ul li::marker { color: var(--ambar); }
-ol li::marker { color: var(--petroleo); font-weight: 800; }
-b, strong { color: #102f38; }
-.box { border-radius: 3.5mm; padding: 3.2mm 4.2mm; margin: 3mm 0; position: relative; }
-.box .rot { display: inline-block; font-size: 7.6pt; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; padding: .7mm 2.6mm; border-radius: 10mm; margin-bottom: 1.6mm; }
-.box p:last-child, .box ul:last-child, .box ol:last-child { margin-bottom: 0; }
-.ouro { background: var(--ambar-claro); border-left: 2mm solid var(--ambar); }
-.ouro .rot { background: var(--ambar); color: #3a2a00; }
-.nunca { background: var(--vermelho-claro); border-left: 2mm solid var(--vermelho); }
-.nunca .rot { background: var(--vermelho); color: #fff; }
-.passo { background: var(--azul-claro); border-left: 2mm solid var(--petroleo); }
-.passo .rot { background: var(--petroleo); color: #fff; }
-.alerta { background: #fff; border: 1.2mm solid var(--vermelho); }
-.alerta .rot { background: var(--vermelho); color: #fff; }
-table { width: 100%; border-collapse: separate; border-spacing: 0; margin: 2.5mm 0 3mm; font-size: 9.6pt; border-radius: 3mm; overflow: hidden; }
-th { background: var(--petroleo); color: #fff; text-align: left; padding: 2mm 3mm; font-size: 8.6pt; letter-spacing: .04em; text-transform: uppercase; }
-td { padding: 1.8mm 3mm; border-bottom: 1px solid #e6e1d6; background: #fff; vertical-align: top; }
-tr:nth-child(even) td { background: #fbfaf6; }
-td:first-child { font-weight: 600; color: #102f38; }
-.ilus { border: .6mm dashed #b9c9cc; border-radius: 4mm; background: repeating-linear-gradient(45deg, #f1f4f3, #f1f4f3 6px, #eef2f1 6px, #eef2f1 12px); display: flex; align-items: center; justify-content: center; text-align: center; color: #7c9196; font-size: 8pt; letter-spacing: .06em; text-transform: uppercase; margin: 3mm 0; }
-.fotos { display: flex; gap: 2.5mm; margin: 3mm 0; }
-.fotos img { flex: 1 1 0; min-width: 0; height: 100%; object-fit: cover; border-radius: 3.5mm; border: .5mm solid #d7e3e5; box-shadow: 0 1.2mm 3mm rgba(14,74,90,.14); display: block; }
-.ilus span::before { content: "🐾"; display: block; font-size: 16pt; margin-bottom: 1mm; filter: grayscale(.4); }
-.lado { display: flex; gap: 5mm; align-items: flex-start; }
-.lado > * { flex: 1; }
-.duas { column-count: 2; column-gap: 6mm; }
-.duas > * { break-inside: avoid; }
-.fase { background: #fff; border-radius: 3.5mm; padding: 3mm 4mm; margin: 2.6mm 0; border: 1px solid #e3ded2; }
-.fase h3 { font-size: 11pt; color: #fff; background: var(--petroleo); display: inline-block; padding: .8mm 3mm; border-radius: 2mm; margin-bottom: 1.6mm; }
-.fase h3 i { color: var(--ambar); font-style: normal; }
-.meta { font-weight: 700; color: var(--petroleo2); }
-.check li { list-style: none; margin-left: -5mm; padding: 2.4mm 3mm 2.4mm 11mm; background: #fff; border-radius: 3mm; margin-bottom: 2.2mm; position: relative; border: 1px solid #e3ded2; }
-.check li::before { content: ""; position: absolute; left: 3.4mm; top: 2.8mm; width: 4.2mm; height: 4.2mm; border: .5mm solid var(--petroleo); border-radius: 1mm; background: #fff; }
-.semana { display: flex; gap: 1.2mm; margin-top: 1.4mm; }
-.semana span { font-size: 7pt; color: var(--cinza); border: 1px solid #cfd8da; border-radius: 1mm; width: 8mm; text-align: center; padding: .3mm 0; }
-
-/* capa */
-.capa { background: linear-gradient(160deg, #0E4A5A 0%, #0b3a47 55%, #082c36 100%); color: #fff; padding: 0; }
-.capa .raio { position: absolute; inset: 0; background: radial-gradient(circle at 75% 30%, rgba(242,178,48,.28), transparent 45%), repeating-linear-gradient(0deg, rgba(255,255,255,.035) 0 1px, transparent 1px 7mm), repeating-linear-gradient(90deg, rgba(255,255,255,.035) 0 1px, transparent 1px 7mm); }
-.capa .logo { position: absolute; top: 30mm; left: 50%; transform: translateX(-50%); width: 88mm; height: 88mm; border-radius: 50%; border: 2.2mm solid var(--ambar); box-shadow: 0 0 0 4mm rgba(242,178,48,.18), 0 10mm 30mm rgba(0,0,0,.35); overflow: hidden; }
-.capa .logo img { width: 100%; height: 100%; object-fit: cover; }
-.capa .txt { position: absolute; top: 130mm; left: 16mm; right: 16mm; text-align: center; }
-.capa .selo { display: inline-block; background: var(--ambar); color: #2e2200; font-weight: 900; letter-spacing: .16em; font-size: 9pt; padding: 1.6mm 5mm; border-radius: 10mm; margin-bottom: 6mm; }
-.capa h1 { color: #fff; font-size: 34pt; line-height: 1.02; margin-bottom: 4mm; }
-.capa h1 em { font-style: normal; color: var(--ambar); }
-.capa .sub1 { font-size: 15pt; font-weight: 600; color: #dceff2; margin-bottom: 8mm; line-height: 1.3; }
-.capa .sub2 { display: inline-block; border: .5mm solid rgba(255,255,255,.5); border-radius: 3mm; padding: 3mm 6mm; font-size: 11.5pt; color: #fff; }
-.capa .sub2 b { color: var(--ambar); }
-.capa .ass { position: absolute; bottom: 14mm; left: 0; right: 0; text-align: center; font-size: 9.5pt; letter-spacing: .2em; text-transform: uppercase; color: #bfe0e6; }
-
-/* abertura de módulo */
-.modulo-num { position: absolute; right: 12mm; top: 14mm; font-family: "Segoe UI Black", Arial; font-size: 72pt; font-weight: 900; color: rgba(14,74,90,.07); line-height: 1; }
-.modulo-num + h1 { padding-right: 34mm; }
-
-/* sumário */
-.sum li { list-style: none; margin-left: -5mm; display: flex; justify-content: space-between; border-bottom: 1px dotted #cdc6b6; padding: 1.5mm 0; }
-.sum .m { font-weight: 800; color: var(--petroleo); }
-
-/* final */
-.final { background: linear-gradient(170deg, #0E4A5A, #082c36); color: #fff; }
-.final h1 { color: #fff; }
-.final p, .final li { color: #e4f1f3; }
-.final b { color: var(--ambar); }
-.final .aviso { background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.25); border-radius: 3.5mm; padding: 4mm 5mm; font-size: 9.2pt; margin-top: 6mm; color: #d6e8eb; }
-.final .logo-p { width: 34mm; height: 34mm; border-radius: 50%; border: 1.4mm solid var(--ambar); overflow: hidden; margin: 0 auto 5mm; }
-.final .logo-p img { width: 100%; height: 100%; object-fit: cover; }
-.final .rodape { color: #a9cbd1; border-top-color: rgba(255,255,255,.2); }
-.final .rodape .n { color: var(--ambar); }
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .surge{opacity:1;transform:none}
+}
 </style>
 </head>
 <body>
 
-<!-- 1. CAPA -->
-<section class="page capa">
-  <div class="raio"></div>
-  <div class="logo"><img src="img/avatar-canal.png" alt="Raio-X Animal"></div>
-  <div class="txt">
-    <div class="selo">MANUAL RAIO-X ANIMAL</div>
-    <h1>O Guia Definitivo para <em>Entender, Educar e Acalmar</em> Seu Cão ou Gato</h1>
-    <div class="sub1">Comportamento, Adestramento Prático<br>e o Protocolo Anti-Fogos de 14 Dias</div>
-    <div class="sub2">Sem gritos. Sem castigos. <b>Com ciência e carinho.</b></div>
+<!-- 1. HERO -->
+<header class="hero">
+  <div class="estrelas" aria-hidden="true">
+    <i style="left:8%;top:14%"></i><i style="left:88%;top:10%;animation-delay:.8s"></i>
+    <i style="left:18%;top:52%;animation-delay:1.6s"></i><i style="left:80%;top:46%;animation-delay:.4s"></i>
+    <i style="left:6%;top:82%;animation-delay:2.2s"></i><i style="left:93%;top:78%;animation-delay:1.2s"></i>
+    <i style="left:50%;top:4%;animation-delay:2.6s"></i><i style="left:30%;top:30%;animation-delay:1.9s;width:4px;height:4px"></i>
+    <i style="left:70%;top:26%;animation-delay:.2s;width:4px;height:4px"></i>
   </div>
-  <div class="ass">Edição Oficial • Canal Raio-X Animal</div>
-</section>
+  <div class="wrap">
+    <span class="selo-topo"><img src="avatar.jpg" alt="">EDIÇÃO OFICIAL • CANAL RAIO-X ANIMAL</span>
+    <h1>Entenda, eduque e acalme seu cão ou gato <em>sem gritos nem castigos</em></h1>
+    <p class="sub">O manual do canal que mostra o que se passa <b>por dentro</b> do seu pet, com o <b>Protocolo Anti-Fogos de 14 Dias</b> para ele atravessar a virada do ano sem pânico.</p>
 
-<!-- 2. INTRO 1 -->
-<section class="page">
-  <div class="topo"><span><b>Introdução</b></span><span>Manual Raio-X Animal</span></div>
-  <h1><span class="tag">Boas-vindas</span>Seu pet não faz "birra"</h1>
-  <p class="lead">No canal, a gente olha <b>por dentro</b> do corpo e da cabeça dos bichos. Aqui, vamos usar esse mesmo olhar no dia a dia da sua casa.</p>
-  <p>A grande virada de chave: <b>cães e gatos não agem por birra, vingança ou teimosia.</b> Todo comportamento tem uma função — aliviar medo, pedir atenção, gastar energia, marcar território, se proteger da dor ou repetir o que já deu certo antes.</p>
-  <table>
-    <tr><th>O que parece</th><th>O que costuma ser</th></tr>
-    <tr><td>O cão destrói o sofá quando você sai</td><td>Ansiedade ou tédio — não "vingança".</td></tr>
-    <tr><td>O gato faz xixi fora da caixa</td><td>Dor, problema na caixa ou estresse — não "pirraça".</td></tr>
-    <tr><td>O cão late para o motoboy</td><td>Ele acha que é dever avisar e expulsar o "invasor". E toda vez o motoboy vai embora… o que reforça o latido.</td></tr>
-    <tr><td>O gato derruba o copo da mesa</td><td>Instinto de caça, curiosidade ou um jeito que funciona para chamar você.</td></tr>
-  </table>
-  <p>Quando você entende a causa, a solução fica <b>simples, gentil e muito mais rápida</b>. Nada de gritos, tapas ou castigos: a punição aumenta o medo, estraga o vínculo e muitas vezes piora o problema — o pet aprende a esconder o comportamento, não a deixar de fazê-lo.</p>
-  <div class="fotos" style="height:52mm"><img src="img/c21.jpg" style="object-position:50% 40%" alt="Cenas do canal Raio-X Animal"><img src="img/c22.jpg" style="object-position:50% 40%" alt="Cenas do canal Raio-X Animal"></div>
-  <div class="box ouro"><span class="rot">Dica de Ouro</span><p>Antes de corrigir qualquer comportamento, pergunte: <b>"o que meu pet ganha ou evita fazendo isso?"</b> A resposta mostra o caminho do treino.</p></div>
-  <div class="rodape"><span>Manual Raio-X Animal</span><span class="n">2</span></div>
-</section>
+    <div class="palco">
+      <div class="anel" aria-hidden="true">
+        <svg viewBox="0 0 200 200"><circle cx="100" cy="100" r="92" fill="none" stroke="#F2B230" stroke-width=".8" stroke-dasharray="2 6" opacity=".7"/>
+          <g fill="#F2B230"><path d="M100 2l2.4 5.6 5.6 2.4-5.6 2.4L100 18l-2.4-5.6L92 10l5.6-2.4z"/><path d="M100 182l2.4 5.6 5.6 2.4-5.6 2.4-2.4 5.6-2.4-5.6-5.6-2.4 5.6-2.4z"/><path d="M190 100l2 4 4 2-4 2-2 4-2-4-4-2 4-2z" opacity=".8"/><path d="M10 100l2 4 4 2-4 2-2 4-2-4-4-2 4-2z" opacity=".8"/></g></svg>
+      </div>
+      <div class="anel b" aria-hidden="true">
+        <svg viewBox="0 0 200 200"><circle cx="100" cy="100" r="80" fill="none" stroke="#fff" stroke-width=".5" stroke-dasharray="1 9" opacity=".5"/>
+          <g fill="#fff" opacity=".85"><circle cx="157" cy="43" r="2"/><circle cx="43" cy="157" r="2"/><circle cx="43" cy="43" r="1.4"/><circle cx="157" cy="157" r="1.4"/></g></svg>
+      </div>
+      <div class="livro"><img src="capa-ebook.jpg" width="600" height="848" alt="Capa do Manual Raio-X Animal com o cachorro e o gato do canal"></div>
+      <div class="carimbo" aria-hidden="true">
+        <svg viewBox="0 0 112 112"><defs><path id="c" d="M56 56m-46 0a46 46 0 1 1 92 0a46 46 0 1 1-92 0"/></defs>
+          <circle cx="56" cy="56" r="55" fill="#0E4A5A" stroke="#F2B230" stroke-width="2"/>
+          <text font-family="Nunito,sans-serif" font-weight="800" font-size="9.6" letter-spacing="1.6" fill="#F2B230"><textPath href="#c">29 PÁGINAS • PDF • ACESSO IMEDIATO •</textPath></text></svg>
+        <img src="avatar.jpg" alt="">
+      </div>
+    </div>
 
-<!-- 3. INTRO 2 -->
-<section class="page">
-  <div class="topo"><span><b>Introdução</b></span><span>Manual Raio-X Animal</span></div>
-  <h1><span class="tag">Guia rápido</span>Como usar este manual</h1>
-  <p class="lead">Feito para consulta rápida, no celular, na hora do problema.</p>
-  <ul class="sum">
-    <li><span><span class="m">Módulo 1</span> — A linguagem secreta de cães e gatos</span><span>p. 4</span></li>
-    <li><span><span class="m">Módulo 2</span> — Protocolo Anti-Fogos de 14 Dias</span><span>p. 9</span></li>
-    <li><span><span class="m">Módulo 3</span> — Adestramento prático para cães</span><span>p. 13</span></li>
-    <li><span><span class="m">Módulo 4</span> — Psicologia e rotina dos gatos</span><span>p. 20</span></li>
-    <li><span><span class="m">Módulo 5</span> — Checklists de bolso</span><span>p. 27</span></li>
-  </ul>
-  <p><b>Por onde começar:</b> leia o Módulo 1 primeiro — a maioria dos "problemas" é um mal-entendido de linguagem. Se as festas de fim de ano estão chegando, comece o Módulo 2 <b>hoje</b>.</p>
-  <div class="box passo"><span class="rot">Passo a Passo</span>
-    <ol>
-      <li><b>Um problema por vez.</b> Tentar resolver tudo junto confunde o pet e cansa você.</li>
-      <li><b>Pouco e sempre:</b> 3 a 5 minutos, 1 a 3 vezes por dia.</li>
-      <li><b>Recompense em até 2 segundos</b> depois do comportamento certo (petisco pequeno, carinho, brincadeira).</li>
-      <li><b>Mesmas palavras e mesmas regras</b> para todo mundo da casa.</li>
-      <li><b>Anote o progresso.</b> Sem registro, parece que "não está funcionando".</li>
-    </ol>
+    <a class="cta" href="https://pay.kiwify.com.br/BoPEhKI">QUERO MEU MANUAL AGORA</a>
+    <div class="garantias-mini"><span>✓ PDF no celular ou impresso</span><span>✓ Cães e gatos</span><span>✓ Garantia de 7 dias</span></div>
   </div>
-  <div class="box ouro"><span class="rot">Dica de Ouro</span><p>Use petiscos do tamanho de um grão de feijão e desconte-os da comida do dia. Para muitos cães, a própria ração serve de recompensa.</p></div>
-  <div class="box alerta"><span class="rot">Atenção</span><p>Mudança <b>brusca</b> de comportamento — agressividade nova, apatia, xixi fora do lugar de repente — pode ser dor ou doença. <b>Primeiro o veterinário, depois o treino.</b></p></div>
-  <div class="rodape"><span>Manual Raio-X Animal</span><span class="n">3</span></div>
-</section>
+</header>
 
-<!-- 4. M1 rabo e orelhas -->
-<section class="page">
-  <div class="topo"><span><b>Módulo 1</b> • Linguagem secreta</span><span>Cães</span></div>
-  <div class="modulo-num">01</div>
-  <h1><span class="tag">Módulo 1 — Decifrando a linguagem secreta</span>O cachorro: rabo e orelhas</h1>
-  <p class="lead">O rabo <b>não</b> é um termômetro de felicidade. Leia três coisas juntas: <b>altura, velocidade e direção</b>.</p>
-  <table>
-    <tr><th>Rabo</th><th>O que significa</th></tr>
-    <tr><td>Altura média, abanando solto, quadril "rebolando"</td><td>Relaxado e amigável.</td></tr>
-    <tr><td>Alto e rígido, abanando curto e rápido</td><td>Alerta, excitação ou tensão — pode anteceder uma reação.</td></tr>
-    <tr><td>Parado na horizontal</td><td>Atenção: avaliando a situação.</td></tr>
-    <tr><td>Baixo ou entre as pernas</td><td>Medo, insegurança, apaziguamento.</td></tr>
-    <tr><td>Abanando mais para a direita (do ponto de vista do cão)</td><td>Tende a emoção positiva. Mais para a esquerda tende a desconforto — estudos ligaram essa assimetria aos lados do cérebro.</td></tr>
-  </table>
-  <table>
-    <tr><th>Orelhas</th><th>O que significa</th></tr>
-    <tr><td>Naturais, relaxadas</td><td>Tranquilo.</td></tr>
-    <tr><td>Para frente e erguidas</td><td>Interesse, atenção a um som ou estímulo.</td></tr>
-    <tr><td>Coladas para trás na cabeça</td><td>Medo, estresse ou apaziguamento.</td></tr>
-    <tr><td>Mexendo para todos os lados</td><td>Tentando entender o que está acontecendo.</td></tr>
-  </table>
-  <div class="fotos" style="height:40mm"><img src="img/c18.jpg" style="object-position:75% 42%" alt="cão com setas no rabo e nas orelhas"><img src="img/f18a.jpg" style="object-position:50% 100%" alt="cão com setas no rabo e nas orelhas"></div>
-  <div class="box ouro"><span class="rot">Dica de Ouro</span><p>Leia o <b>corpo inteiro</b>, nunca uma parte só. Rabo abanando + corpo duro + olhar fixo = <b>"fique longe"</b>. Raças de orelha caída ou rabo cortado/enrolado exigem atenção extra aos outros sinais.</p></div>
-  <div class="rodape"><span>Módulo 1 • Linguagem secreta</span><span class="n">4</span></div>
-</section>
-
-<!-- 5. M1 sinais de calma -->
-<section class="page">
-  <div class="topo"><span><b>Módulo 1</b> • Linguagem secreta</span><span>Cães</span></div>
-  <h1><span class="tag">Módulo 1</span>O cachorro: bocejo, olhar e os "sinais de calma"</h1>
-  <p class="lead">Cães usam gestos sutis para dizer <b>"estou desconfortável"</b> e para acalmar a si mesmos e os outros.</p>
-  <div class="duas">
-    <div><h2>Bocejo fora de hora</h2><p>Sem sono, é estresse leve. Comum no veterinário, no banho ou quando alguém abraça o cão.</p></div>
-    <div><h2>Lamber o focinho</h2><p>Uma lambida rápida no próprio nariz: desconforto ou ansiedade.</p></div>
-    <div><h2>Olho de baleia</h2><p>Vira a cabeça mas mantém os olhos em você, mostrando o branco. Sinal forte de tensão — <b>dê espaço</b>.</p></div>
-    <div><h2>Desviar o olhar</h2><p>Educação canina: "não quero confronto".</p></div>
-    <div><h2>Olhar fixo + corpo congelado</h2><p>Ameaça ou guarda de comida/brinquedo. Não insista e não tente tirar o objeto.</p></div>
-    <div><h2>Sacudir o corpo</h2><p>Como se estivesse molhado, depois de uma situação tensa: um "reset", alívio do estresse.</p></div>
-    <div><h2>Farejar o chão do nada</h2><p>Muitas vezes é uma pausa para baixar a tensão do momento.</p></div>
-    <div><h2>Peso do corpo</h2><p>Corpo baixo e peso para trás = medo. Inclinado para frente e duro = confronto.</p></div>
+<!-- 2. DORES -->
+<section class="bloco">
+  <div class="wrap">
+    <div class="titulo surge"><span class="rot">Você se reconhece?</span><h2>Seu pet não faz “birra”. Ele está tentando te dizer algo.</h2></div>
+    <div class="dores">
+      <div class="dor surge"><div class="ic">🎆</div><div><b>Pânico com fogos no fim de ano</b><span>Treme, se esconde, tenta fugir e você não sabe como ajudar.</span></div></div>
+      <div class="dor surge"><div class="ic">🛵</div><div><b>Latidos no portão e no motoboy</b><span>Todo dia o mesmo escândalo, e gritar “PARA!” só piora.</span></div></div>
+      <div class="dor surge"><div class="ic">💧</div><div><b>Xixi fora do lugar</b><span>No tapete, na cama, fora da caixa de areia, mesmo depois de bronca.</span></div></div>
+      <div class="dor surge"><div class="ic">🐾</div><div><b>Sofá arranhado e sinais silenciosos</b><span>Arranhões, objetos no chão e aqueles sinais discretos de estresse ou dor que quase ninguém percebe.</span></div></div>
+    </div>
+    <p class="ponte surge">Quando você entende <b>a causa</b>, a solução fica simples, gentil e muito mais rápida. É isso que o manual ensina.</p>
   </div>
-  <div class="fotos" style="height:38mm"><img src="img/f15a.jpg" style="object-position:50% 45%" alt="os sinais de calma"><img src="img/f16a.jpg" style="object-position:50% 45%" alt="os sinais de calma"></div>
-  <div class="box nunca"><span class="rot">Nunca Faça Isso</span><p><b>Punir o rosnado.</b> O rosnado é o aviso. Se o cão aprende que avisar dá castigo, ele pode pular direto para a mordida.</p></div>
-  <div class="box ouro"><span class="rot">Dica de Ouro</span><p>Abraço é gesto de primata. Muitos cães toleram, poucos adoram. Observe bocejo, lambida e olho de baleia quando você abraça — e prefira carinho no peito e na lateral do pescoço.</p></div>
-  <div class="rodape"><span>Módulo 1 • Linguagem secreta</span><span class="n">5</span></div>
 </section>
 
-<!-- 6. M1 gato cauda bigodes -->
-<section class="page">
-  <div class="topo"><span><b>Módulo 1</b> • Linguagem secreta</span><span>Gatos</span></div>
-  <h1><span class="tag">Módulo 1</span>O gato: cauda e bigodes</h1>
-  <table>
-    <tr><th>Cauda</th><th>O que significa</th></tr>
-    <tr><td>Erguida, com a ponta curvada (ponto de interrogação)</td><td>Cumprimento amigável: "oi, que bom te ver".</td></tr>
-    <tr><td>Eriçada e inflada</td><td>Medo intenso — ele quer parecer maior.</td></tr>
-    <tr><td>Batendo de um lado para o outro com força</td><td>Irritação. <b>Pare o carinho agora.</b></td></tr>
-    <tr><td>Só a pontinha tremendo</td><td>Concentração, modo caçador.</td></tr>
-    <tr><td>Enrolada no corpo, relaxado</td><td>Calmo ou com frio.</td></tr>
-    <tr><td>Baixa ou entre as patas, corpo encolhido</td><td>Medo, insegurança — ou dor.</td></tr>
-  </table>
-  <h2>Bigodes (vibrissas): os sensores do gato</h2>
-  <p>São pelos ligados a nervos que captam toque e movimento do ar. Ajudam o gato a medir passagens e a se orientar no escuro.</p>
-  <table>
-    <tr><th>Bigodes</th><th>O que significa</th></tr>
-    <tr><td>Relaxados, para os lados</td><td>Tranquilo.</td></tr>
-    <tr><td>Projetados para frente</td><td>Interesse, curiosidade, caça.</td></tr>
-    <tr><td>Colados para trás no rosto</td><td>Medo ou defesa.</td></tr>
-  </table>
-  <div class="fotos" style="height:42mm"><img src="img/f20a.jpg" style="object-position:50% 38%" alt="gato com setas na cauda e nos bigodes"><img src="img/f20e.jpg" style="object-position:50% 40%" alt="gato com setas na cauda e nos bigodes"></div>
-  <div class="box ouro"><span class="rot">Dica de Ouro</span><p><b>Nunca corte os bigodes.</b> Potes fundos e estreitos que encostam neles incomodam muitos gatos — prefira potes <b>largos e rasos</b>.</p></div>
-  <div class="rodape"><span>Módulo 1 • Linguagem secreta</span><span class="n">6</span></div>
-</section>
-
-<!-- 7. M1 gato piscada ronronar -->
-<section class="page">
-  <div class="topo"><span><b>Módulo 1</b> • Linguagem secreta</span><span>Gatos</span></div>
-  <h1><span class="tag">Módulo 1</span>O gato: piscada lenta, ronronar e postura</h1>
-  <h2>A piscada lenta: o "beijo de gato"</h2>
-  <p>Olhos semicerrados que fecham devagar = <b>confiança</b>. Pesquisas mostraram que gatos tendem a se aproximar mais de pessoas que piscam devagar para eles.</p>
-  <div class="box passo"><span class="rot">Passo a Passo</span>
-    <ol><li>Olhe o gato com o rosto relaxado, sem encarar.</li><li>Feche os olhos devagar por 1 a 2 segundos.</li><li>Abra devagar e desvie levemente o olhar. Muitos gatos respondem com a mesma piscada.</li></ol>
+<!-- 3. CONTEÚDO -->
+<section class="bloco" style="background:#fff">
+  <div class="wrap">
+    <div class="titulo surge"><span class="rot">O que vem nas 29 páginas</span><h2>5 módulos práticos, direto ao ponto</h2><p>Com as mesmas cenas 3D dos vídeos do canal.</p></div>
+    <div class="cenas surge">
+      <figure><img src="cena-fogos.jpg" width="640" height="480" alt="Cachorro assustado com fogos" loading="lazy"><figcaption>Anti-Fogos</figcaption></figure>
+      <figure><img src="cena-portao.jpg" width="640" height="480" alt="Cachorro latindo no portão" loading="lazy"><figcaption>Portão</figcaption></figure>
+      <figure><img src="cena-gato.jpg" width="640" height="480" alt="Gato fazendo a piscada lenta" loading="lazy"><figcaption>Gatos</figcaption></figure>
+    </div>
+    <div class="modulos">
+      <div class="mod surge"><div class="n">1</div><div><h3>A linguagem secreta de cães e gatos</h3><p>Rabo, orelhas, bocejos, sinais de calma, cauda, bigodes e a piscada lenta: o que cada gesto quer dizer.</p></div></div>
+      <div class="mod destaque surge"><div class="n">2</div><div><h3>Protocolo Anti-Fogos de 14 Dias <span class="tag-novo">FIM DE ANO</span></h3><p>Cronograma dia a dia com dessensibilização e o Checklist da Noite da Virada.</p></div></div>
+      <div class="mod surge"><div class="n">3</div><div><h3>Adestramento prático sem gritos</h3><p>Portão e motoboy, xixi no lugar certo, fuga pelo portão, passeio sem puxar e os comandos Senta, Fica e Vem.</p></div></div>
+      <div class="mod surge"><div class="n">4</div><div><h3>Psicologia felina</h3><p>Sofá e objetos derrubados, a regra N+1 da caixa de areia, hidratação e gatificação barata.</p></div></div>
+      <div class="mod surge"><div class="n">5</div><div><h3>Checklists semanais de bolso</h3><p>Prontos para usar no celular ou imprimir e colar na geladeira.</p></div></div>
+    </div>
+    <div class="cta-meio"><a class="cta" href="https://pay.kiwify.com.br/BoPEhKI">QUERO MEU MANUAL AGORA</a></div>
   </div>
-  <h2>Ronronar não é só alegria</h2>
-  <div class="lado">
-    <div class="box ouro" style="margin-top:0"><span class="rot">De prazer</span><p>No colo, corpo solto, olhos semicerrados, às vezes "amassando pãozinho".</p></div>
-    <div class="box nunca" style="margin-top:0"><span class="rot">De autoacalmação</span><p>Gatos também ronronam com <b>dor, medo</b>, no veterinário ou doentes. Ronronando <b>escondido, encolhido e sem comer</b>? Suspeite de dor.</p></div>
+</section>
+
+<!-- 4. OFERTA + GARANTIA -->
+<section class="bloco oferta" id="oferta">
+  <div class="wrap">
+    <div class="titulo surge"><span class="rot">Oferta</span><h2>Tudo o que você recebe hoje</h2><p>Pagamento único. Sem mensalidade.</p></div>
+    <div class="caixa surge">
+      <img class="capinha" src="capa-ebook.jpg" width="600" height="848" alt="" loading="lazy">
+      <h3>Manual Raio-X Animal</h3>
+      <ul class="lista">
+        <li>E-book completo em PDF, 29 páginas ilustradas</li>
+        <li>Protocolo Anti-Fogos de 14 Dias + Checklist da Virada</li>
+        <li>Adestramento sem gritos para cães</li>
+        <li>Guia de psicologia felina</li>
+        <li>Checklists semanais para celular ou impressão</li>
+        <li>Acesso imediato após a confirmação do pagamento</li>
+      </ul>
+      <div class="preco">
+        <div class="de">Acesso imediato por apenas</div>
+        <div class="valor"><sup>R$</sup>19,70</div>
+        <div class="forma">à vista no Pix ou no cartão • pagamento único</div>
+      </div>
+      <a class="cta" href="https://pay.kiwify.com.br/BoPEhKI">QUERO MEU MANUAL AGORA<small>Compra segura pela Kiwify</small></a>
+    </div>
+    <div class="garantia surge">
+      <div class="sel"><span><b>7</b>DIAS</span></div>
+      <p><b>Garantia incondicional de 7 dias.</b> Se não gostar, é só pedir o reembolso pela Kiwify dentro do prazo e você recebe 100% do valor de volta, sem perguntas.</p>
+    </div>
   </div>
-  <h2>Postura</h2>
-  <ul>
-    <li><b>Barriga para cima:</b> confiança — mas <b>não</b> é convite para carinho na barriga. É a área mais vulnerável; muitos reagem com mordida e chute.</li>
-    <li><b>"Pãozinho"</b> (patas escondidas embaixo do corpo): relaxado, mas pronto para levantar.</li>
-    <li><b>Corpo arqueado de lado e pelo eriçado:</b> medo e defesa.</li>
-    <li><b>Agachado, tenso, olhos semicerrados e cabeça baixa por horas:</b> possível dor.</li>
-  </ul>
-  <div class="fotos" style="height:40mm"><img src="img/f20g.jpg" style="object-position:50% 42%" alt="gato fazendo a piscada lenta"><img src="img/f10a.jpg" style="object-position:50% 45%" alt="gato fazendo a piscada lenta"></div>
-  <div class="rodape"><span>Módulo 1 • Linguagem secreta</span><span class="n">7</span></div>
 </section>
 
-<!-- 8. M1 tabela comparativa -->
-<section class="page">
-  <div class="topo"><span><b>Módulo 1</b> • Linguagem secreta</span><span>Tabela rápida</span></div>
-  <h1><span class="tag">Módulo 1</span>O que você acha <span style="color:var(--ambar)">vs.</span> o que ele realmente sente</h1>
-  <table>
-    <tr><th style="width:30%">Comportamento</th><th style="width:27%">O que você acha</th><th>O que ele realmente sente</th></tr>
-    <tr><td>🐶 Rabo alto e rígido, abanando</td><td>"Está feliz"</td><td>Alerta ou tenso; pode reagir.</td></tr>
-    <tr><td>🐶 Bocejo no veterinário</td><td>"Está com sono"</td><td>Estresse — tentando se acalmar.</td></tr>
-    <tr><td>🐶 "Cara de culpado" após a bagunça</td><td>"Ele sabe que errou"</td><td>Reage à sua voz e postura; o "olhar de culpa" é apaziguamento.</td></tr>
-    <tr><td>🐶 Pula em você</td><td>"Falta de educação"</td><td>Busca de contato; aprendeu que funciona.</td></tr>
-    <tr><td>🐶 Late para o portão</td><td>"Quer brigar"</td><td>Quer avisar e afastar o "invasor".</td></tr>
-    <tr><td>🐶 Rosna ao lado do pote</td><td>"Está sendo mau"</td><td>Medo de perder um recurso importante.</td></tr>
-    <tr><td>🐱 Mostra a barriga</td><td>"Quer carinho na barriga"</td><td>Confia em você, mas a barriga é zona proibida.</td></tr>
-    <tr><td>🐱 Ronrona</td><td>"Está feliz"</td><td>Pode ser felicidade <b>ou</b> dor e medo.</td></tr>
-    <tr><td>🐱 Derruba objetos</td><td>"Quer me irritar"</td><td>Brincadeira, curiosidade ou pedido de atenção.</td></tr>
-    <tr><td>🐱 Xixi fora da caixa</td><td>"Vingança"</td><td>Problema na caixa, estresse ou doença urinária.</td></tr>
-    <tr><td>🐱 Traz um inseto de "presente"</td><td>"Nojeira"</td><td>Instinto de caça — comportamento natural.</td></tr>
-    <tr><td>🐱 Morde de leve no meio do carinho</td><td>"Do nada ficou bravo"</td><td>Excesso de estímulo: a cauda e a pele já tinham avisado.</td></tr>
-  </table>
-  <div class="box ouro"><span class="rot">Dica de Ouro</span><p>Na dúvida, observe o <b>contexto</b> e o <b>corpo todo</b> durante 10 segundos antes de reagir. Pergunte: o que aconteceu logo antes?</p></div>
-  <div class="rodape"><span>Módulo 1 • Linguagem secreta</span><span class="n">8</span></div>
-</section>
-
-<!-- 9. M2 por que pânico -->
-<section class="page">
-  <div class="topo"><span><b>Módulo 2</b> • Especial Fim de Ano</span><span>Anti-Fogos</span></div>
-  <div class="modulo-num">02</div>
-  <h1><span class="tag">Módulo 2 — Protocolo Anti-Fogos de 14 Dias</span>Por que os fogos causam pânico</h1>
-  <p class="lead">O ouvido do cão capta sons muito mais agudos que o nosso — até cerca de <b>45 mil Hz</b>, contra <b>20 mil Hz</b> dos humanos — e percebe sons mais fracos e mais distantes. Para ele, um estouro é um estrondo <b>imprevisível, sem origem e sem fim</b>.</p>
-  <h2>O que acontece por dentro</h2>
-  <ul>
-    <li>O cérebro liga o modo <b>luta ou fuga</b>: adrenalina e cortisol sobem, o coração dispara, a respiração vira ofego.</li>
-    <li><b>Sinais:</b> tremer, babar, ofegar, se esconder, tentar fugir, cavar, latir, fazer xixi ou cocô, destruir portas.</li>
-    <li>Cada noite de pânico sem ajuda pode <b>piorar o medo</b> no ano seguinte (sensibilização).</li>
-    <li>O fim de ano é um dos períodos com <b>mais cães perdidos</b>: em pânico, eles pulam muros e atravessam portões.</li>
-  </ul>
-  <div class="box nunca"><span class="rot">O mito do calmante</span><p>Alguns sedativos antigos (como a acepromazina) deixam o corpo "travado", mas <b>não tiram o medo</b> — o cão continua apavorado por dentro, só sem conseguir reagir, e pode até ficar mais sensível ao som. Existem medicações próprias para medo de barulho, mas <b>só o veterinário avalia, prescreve e define a dose.</b> Nunca dê remédio humano.</p></div>
-  <div class="fotos" style="height:40mm"><img src="img/c17.jpg" style="object-position:50% 34%" alt="raio-X do ouvido do cão"><img src="img/c17.jpg" style="object-position:50% 88%" alt="raio-X do ouvido do cão"></div>
-  <div class="box ouro"><span class="rot">Dica de Ouro</span><p>Consolar seu cão com calma <b>não "reforça o medo"</b>. Medo é emoção, não um truque que se aprende com recompensa. Fique perto, com voz tranquila e movimentos lentos.</p></div>
-  <div class="rodape"><span>Módulo 2 • Especial Fim de Ano</span><span class="n">9</span></div>
-</section>
-
-<!-- 10. M2 antes de começar -->
-<section class="page">
-  <div class="topo"><span><b>Módulo 2</b> • Especial Fim de Ano</span><span>Anti-Fogos</span></div>
-  <h1><span class="tag">Módulo 2</span>Antes de começar o protocolo</h1>
-  <p class="lead">O Protocolo Anti-Fogos usa dois princípios científicos do comportamento:</p>
-  <div class="lado">
-    <div class="box passo" style="margin-top:0"><span class="rot">Dessensibilização</span><p>Expor o cão ao som em volume tão baixo que ele <b>não se assusta</b>, aumentando aos pouquinhos.</p></div>
-    <div class="box passo" style="margin-top:0"><span class="rot">Contracondicionamento</span><p>Associar o som a algo <b>muito bom</b>: petisco especial, brincadeira favorita.</p></div>
+<!-- dúvidas rápidas -->
+<section class="bloco">
+  <div class="wrap">
+    <div class="titulo surge"><span class="rot">Dúvidas</span><h2>Perguntas rápidas</h2></div>
+    <div class="faq surge">
+      <details><summary>Como eu recebo o manual?</summary><p>Logo após a confirmação do pagamento, a Kiwify envia o acesso ao PDF para o seu e-mail. No Pix, costuma chegar em poucos minutos.</p></details>
+      <details><summary>Serve para cães e gatos?</summary><p>Sim. Há módulos só de cães, um módulo inteiro de psicologia felina e checklists para os dois.</p></details>
+      <details><summary>Dá tempo de usar o Protocolo Anti-Fogos antes da virada?</summary><p>O protocolo tem 14 dias, então o ideal é começar o quanto antes. Se faltar menos tempo, o Checklist da Noite da Virada ajuda a preparar a casa e o seu pet para a noite.</p></details>
+      <details><summary>Preciso imprimir?</summary><p>Não. O PDF foi feito para ler no celular, mas também fica ótimo impresso em A4.</p></details>
+    </div>
   </div>
-  <h2>O que você vai precisar</h2>
-  <ul>
-    <li>Gravações de fogos e trovões (vídeos de fogos servem), tocadas numa caixa de som.</li>
-    <li>Petiscos de alto valor picados bem pequenos (ex.: frango cozido sem tempero).</li>
-    <li>Um "lugar seguro" — a toca — já montado (veja o checklist da virada).</li>
-    <li>5 a 10 minutos por dia.</li>
-  </ul>
-  <div class="box passo"><span class="rot">Regras de Ouro do treino</span>
-    <ol>
-      <li>O som começa no <b>volume mínimo</b>, quase inaudível.</li>
-      <li>O petisco só aparece <b>quando o som toca</b>. O som para, o petisco some.</li>
-      <li>Se o cão parar de comer, tremer, se esconder ou ofegar, você foi rápido demais: <b>abaixe o volume e volte uma etapa</b>.</li>
-      <li>Termine sempre com o cão tranquilo.</li>
-    </ol>
+</section>
+
+<!-- 5. RODAPÉ -->
+<footer>
+  <div class="wrap">
+    <p><b>Aviso:</b> este material é educativo e trata de comportamento animal. Ele não substitui a consulta, o diagnóstico nem o tratamento feitos por médico-veterinário. Em caso de dor, doença ou emergência, procure um veterinário.</p>
+    <p>© <span id="ano">2026</span> Canal Raio-X Animal. Todos os direitos reservados.</p>
   </div>
-  <div class="fotos" style="height:36mm"><img src="img/f17a.jpg" style="object-position:50% 36%" alt="cão comendo petisco ao lado da caixa de som"><img src="img/f17b.jpg" style="object-position:50% 40%" alt="cão comendo petisco ao lado da caixa de som"></div>
-  <div class="box alerta"><span class="rot">Importante</span><p>14 dias é um protocolo <b>intensivo</b> para a urgência do fim de ano. Cães com pânico severo precisam de mais tempo e de acompanhamento veterinário e/ou comportamental. Comece o quanto antes.</p></div>
-  <div class="rodape"><span>Módulo 2 • Especial Fim de Ano</span><span class="n">10</span></div>
-</section>
+</footer>
 
-<!-- 11. M2 cronograma -->
-<section class="page">
-  <div class="topo"><span><b>Módulo 2</b> • Especial Fim de Ano</span><span>Anti-Fogos</span></div>
-  <h1><span class="tag">Módulo 2 • Passo a Passo</span>Cronograma de 14 dias</h1>
-  <div class="fase"><h3><i>Dias 1 a 4</i> — "O som existe, e ele traz coisa boa"</h3>
-    <ul><li>Volume mínimo, caixa de som em <b>outro cômodo</b>.</li><li>2 sessões de 5 minutos por dia: som toca 5 a 10 segundos → petisco. Som para → nada.</li><li>Brincadeiras e refeições com o som baixinho ao fundo.</li></ul>
-    <p class="meta">Meta: o cão ouve o estouro e olha para você esperando o petisco.</p></div>
-  <div class="fase"><h3><i>Dias 5 a 9</i> — "Mais perto e um pouco mais alto"</h3>
-    <ul><li>Aumente o volume <b>bem devagar</b> (um pouco por dia) e traga a caixa para o mesmo cômodo.</li><li>Varie: estouros isolados, sequências, trovões, apitos.</li><li>Treine em horários diferentes, inclusive à noite, com luzes piscando (TV ou lanterna) para simular os clarões.</li><li>Use brinquedos recheados (com patê ou ração úmida) durante o som.</li></ul>
-    <p class="meta">Meta: o cão continua comendo e brincando com volume moderado.</p></div>
-  <div class="fase"><h3><i>Dias 10 a 14</i> — "Ensaios da noite real"</h3>
-    <ul><li>Ensaios gerais: cortinas fechadas, música ou ruído ligado, cão na toca, sessão de 10 a 15 minutos.</li><li>Pratique a rotina da virada: passeio longo de manhã, refeição antes do anoitecer, toca pronta.</li><li>Não aumente mais o volume se aparecer qualquer sinal de medo — consolide o que já funciona.</li></ul>
-    <p class="meta">Meta: o cão vê a toca como lugar seguro e se recupera rápido depois de cada estouro.</p></div>
-  <div class="box ouro"><span class="rot">Dica de Ouro</span><p>Anote todo dia o volume usado e a reação do cão (0 = tranquilo, 1 = atento, 2 = tenso, 3 = medo). Só suba o volume depois de <b>dois dias seguidos com nota 0 ou 1</b>.</p></div>
-  <div class="rodape"><span>Módulo 2 • Especial Fim de Ano</span><span class="n">11</span></div>
-</section>
+<div class="barra" id="barra"><a class="cta" href="https://pay.kiwify.com.br/BoPEhKI">QUERO MEU MANUAL AGORA</a></div>
 
-<!-- 12. M2 checklist virada -->
-<section class="page">
-  <div class="topo"><span><b>Módulo 2</b> • Especial Fim de Ano</span><span>Anti-Fogos</span></div>
-  <h1><span class="tag">Módulo 2</span>Checklist da Noite da Virada</h1>
-  <div class="box passo" style="margin-top:1mm"><span class="rot">Prepare o ambiente seguro</span>
-    <ul>
-      <li><b>Toca:</b> caixa de transporte aberta ou cantinho embaixo de uma mesa, coberto com manta, com cama, água e uma peça com o seu cheiro.</li>
-      <li><b>Cômodo</b> mais interno e silencioso da casa; janelas e cortinas fechadas.</li>
-      <li><b>Som de fundo:</b> TV, música calma ou ventilador para mascarar os estouros.</li>
-      <li><b>Feromônio calmante</b> para cães (difusor ou coleira) ligado alguns dias antes, se o veterinário recomendar.</li>
-      <li><b>Enriquecimento:</b> brinquedo recheado, tapete de lamber congelado, mordedor apropriado — mastigar e lamber acalmam.</li>
-      <li><b>Gasto de energia:</b> passeio longo e brincadeira durante o dia; refeição algumas horas antes dos fogos.</li>
-      <li><b>Identificação:</b> plaquinha com telefone na coleira e microchip com dados atualizados.</li>
-      <li><b>Segurança:</b> portões, muros e telas checados; ninguém abre a porta da rua com o cão solto.</li>
-      <li><b>Medicação prescrita?</b> Dê no horário exato que o veterinário indicou — muitas precisam ser dadas antes dos fogos começarem.</li>
-    </ul>
-  </div>
-  <div class="box nunca"><span class="rot">Nunca Faça Isso</span>
-    <ul>
-      <li>Deixar o cão sozinho no quintal ou amarrado.</li>
-      <li>Levar o cão para ver os fogos ou para festas barulhentas.</li>
-      <li>Brigar, prender à força ou tirar o cão do esconderijo.</li>
-      <li>Colocar algodão no ouvido sem orientação veterinária.</li>
-      <li>Dar calmante humano ou "remédio caseiro".</li>
-      <li>Abrir a porta da rua durante os estouros.</li>
-    </ul>
-  </div>
-  <div class="box ouro"><span class="rot">Dica de Ouro</span><p>Uma faixa elástica bem ajustada ao redor do tronco (técnica de pressão, tipo "camisa antiansiedade") ajuda alguns cães. <b>Teste antes da virada</b>, com calma, para ver se o seu gosta.</p></div>
-  <div class="rodape"><span>Módulo 2 • Especial Fim de Ano</span><span class="n">12</span></div>
-</section>
-
-<!-- 13. M3 motoboy -->
-<section class="page">
-  <div class="topo"><span><b>Módulo 3</b> • Adestramento sem gritos</span><span>Cães</span></div>
-  <div class="modulo-num">03</div>
-  <h1><span class="tag">Módulo 3 — Adestramento prático para cães</span>A guerra contra o motoboy e o portão</h1>
-  <p class="lead">Para o cão, o motoboy é um invasor que chega, faz barulho e… vai embora. Na cabeça dele, foi o latido que expulsou o invasor. <b>Resultado: o latido é recompensado todo santo dia.</b></p>
-  <p>E gritar "PARA!" não funciona: para o cão, <b>você está latindo junto</b>.</p>
-  <div class="box passo"><span class="rot">Método 2 segundos de checagem + 3 segundos de silêncio</span>
-    <ol>
-      <li>O cão late. Vá até ele <b>com calma</b>, sem gritar.</li>
-      <li><b>Checagem (2 segundos):</b> olhe para o portão junto com ele e diga em tom tranquilo "obrigado, já vi". A mensagem é: "recebi o aviso, eu assumo daqui".</li>
-      <li><b>Silêncio (3 segundos):</b> espere ele ficar quieto por 3 segundos. Na hora, marque com "isso!" e dê um petisco — de preferência <b>longe do portão</b>, chamando-o para trás de você.</li>
-      <li>Aumente aos poucos: 5, 8, 10 segundos de silêncio antes do petisco.</li>
-      <li><b>Treine "de mentira":</b> peça a alguém para tocar a campainha ou passar de moto várias vezes seguidas.</li>
-    </ol>
-  </div>
-  <h2>Reduza os gatilhos</h2>
-  <ul>
-    <li>Película fosca ou tela no portão e na janela para o cão não ver a rua o tempo todo.</li>
-    <li>Som de fundo (rádio, TV) nos horários de entregas.</li>
-    <li>Não deixe o cão "de vigia" o dia inteiro na janela ou no portão.</li>
-  </ul>
-  <div class="fotos" style="height:34mm"><img src="img/c11.jpg" style="object-position:50% 43%" alt="cão no portão e motoboy"><img src="img/f11a.jpg" style="object-position:50% 46%" alt="cão no portão e motoboy"></div>
-  <div class="box ouro"><span class="rot">Dica de Ouro</span><p>Mais exercício físico e mental (farejar, brinquedos de comida) = <b>menos energia sobrando</b> para patrulhar o portão.</p></div>
-  <div class="rodape"><span>Módulo 3 • Adestramento sem gritos</span><span class="n">13</span></div>
-</section>
-
-<!-- 14. M3 xixi filhote -->
-<section class="page">
-  <div class="topo"><span><b>Módulo 3</b> • Adestramento sem gritos</span><span>Cães</span></div>
-  <h1><span class="tag">Módulo 3</span>Xixi e cocô no lugar certo: filhotes</h1>
-  <p class="lead">Regra prática: um filhote segura o xixi por cerca de <b>1 hora para cada mês de idade</b> (por poucas horas no máximo). Um filhote de 2 meses precisa ir ao "banheiro" muitas vezes por dia.</p>
-  <div class="box passo"><span class="rot">Os 5 momentos de levar ao lugar certo</span>
-    <ol>
-      <li>Logo ao <b>acordar</b> (inclusive das sonecas).</li>
-      <li>De 5 a 15 minutos <b>depois de comer ou beber</b>.</li>
-      <li>Depois de <b>brincar</b> ou de uma agitação.</li>
-      <li><b>Antes de dormir.</b></li>
-      <li>Quando ele começar a <b>farejar o chão e andar em círculos</b>.</li>
-    </ol>
-  </div>
-  <h2>No lugar certo (tapete higiênico, jornal ou quintal)</h2>
-  <ul>
-    <li>Leve-o no colo ou na guia, fique parado e em silêncio.</li>
-    <li>Quando ele fizer, elogie com alegria e dê um petisco <b>em até 2 segundos</b>, ali mesmo.</li>
-    <li>Diga sempre a mesma palavra ("xixi!") enquanto ele faz: com o tempo, vira um comando.</li>
-  </ul>
-  <h2>Quando você não puder vigiar</h2>
-  <p>Deixe o filhote num espaço pequeno (cercadinho) com a cama de um lado e o tapete do outro. Cão não gosta de fazer onde dorme, então o espaço reduzido ajuda a acertar.</p>
-  <div class="fotos" style="height:36mm"><img src="img/f05c.jpg" style="object-position:50% 50%" alt="filhote no tapete higiênico"><img src="img/f15b.jpg" style="object-position:50% 45%" alt="filhote no tapete higiênico"></div>
-  <div class="box nunca"><span class="rot">Nunca Faça Isso</span><p><b>Esfregar o focinho no xixi</b>, gritar ou bater. O filhote não liga o castigo ao que fez minutos antes; aprende só que fazer na sua frente é perigoso — e passa a se esconder para fazer.</p></div>
-  <div class="rodape"><span>Módulo 3 • Adestramento sem gritos</span><span class="n">14</span></div>
-</section>
-
-<!-- 15. M3 xixi adulto -->
-<section class="page">
-  <div class="topo"><span><b>Módulo 3</b> • Adestramento sem gritos</span><span>Cães</span></div>
-  <h1><span class="tag">Módulo 3</span>Xixi e cocô: cães adultos e os erros mais comuns</h1>
-  <p class="lead">Adulto fazendo fora do lugar pode ser hábito nunca ensinado, marcação de território, medo, idade avançada ou <b>problema de saúde</b> (infecção urinária, cálculo, doença renal, diabetes). Começou de repente? <b>Veterinário primeiro.</b></p>
-  <div class="box passo"><span class="rot">Passo a Passo para reeducar</span>
-    <ol>
-      <li><b>Volte ao básico:</b> horários fixos de passeio ou de levar ao tapete (ao acordar, depois de comer, antes de dormir).</li>
-      <li><b>Recompense toda vez</b> que ele fizer no lugar certo, por 2 a 3 semanas.</li>
-      <li><b>Limpe os acidentes com limpador enzimático</b> ou produto próprio para urina animal. Evite amônia (cheira parecido com urina e atrai o cão de volta).</li>
-      <li><b>Bloqueie</b> por um tempo o acesso aos lugares "preferidos" dos erros.</li>
-      <li><b>Machos que marcam:</b> a castração pode reduzir a marcação (converse com o veterinário). Interrompa com calma quando ele levantar a pata e leve ao local certo.</li>
-    </ol>
-  </div>
-  <h2>Os 5 erros mais comuns</h2>
-  <table>
-    <tr><th>Erro</th><th>Por que atrapalha</th></tr>
-    <tr><td>Trocar o tapete de lugar toda hora</td><td>O cão perde a referência do "banheiro".</td></tr>
-    <tr><td>Tapete colado à comida ou à cama</td><td>Cães evitam fazer onde comem e dormem.</td></tr>
-    <tr><td>Brigar depois do fato</td><td>Ele não entende o motivo e passa a se esconder.</td></tr>
-    <tr><td>Limpar com produto de cheiro forte</td><td>O cheiro de urina continua para o nariz dele.</td></tr>
-    <tr><td>Esperar que ele "avise"</td><td>Avisar é algo que se ensina, não que ele nasce sabendo.</td></tr>
-  </table>
-  <div class="box ouro"><span class="rot">Dica de Ouro</span><p>Coloque um pedacinho do tapete usado (com cheiro de xixi) no tapete novo: o cheiro diz "o banheiro é aqui".</p></div>
-  <div class="rodape"><span>Módulo 3 • Adestramento sem gritos</span><span class="n">15</span></div>
-</section>
-
-<!-- 16. M3 rotina e separação -->
-<section class="page">
-  <div class="topo"><span><b>Módulo 3</b> • Adestramento sem gritos</span><span>Cães</span></div>
-  <h1><span class="tag">Módulo 3</span>Rotina, passeio cancelado e ansiedade de separação</h1>
-  <p class="lead">Como o cão "sabe que está na hora"? Ele tem relógio biológico e é mestre em perceber rotinas: o barulho da chave, você trocando de roupa, a luz da tarde. Há até a hipótese de que ele <b>"sente o tempo" pelo cheiro</b>, que vai mudando na casa ao longo do dia.</p>
-  <p>Por isso, quando o passeio esperado não acontece, vem a frustração: agitação, latido, coisas roídas ou desânimo. O passeio não é só xixi: é <b>farejar, gastar energia e descarregar estresse</b>.</p>
-  <div class="box passo"><span class="rot">Dia sem passeio? Faça isto</span>
-    <ul>
-      <li>10 a 15 minutos de <b>"passeio de nariz"</b> em casa: esconda ração pelos cômodos e deixe-o procurar.</li>
-      <li>Brinquedos de comida, tapete de lamber, caixa de papelão com petiscos e jornal amassado.</li>
-      <li>5 minutos de treino de truques — cansa a mente tanto quanto uma caminhada curta.</li>
-    </ul>
-  </div>
-  <h2>Ansiedade de separação: os sinais</h2>
-  <p>Latir ou uivar, destruir portas e janelas, xixi só quando está sozinho, babar muito, não comer na sua ausência.</p>
-  <div class="box passo"><span class="rot">Passo a Passo para prevenir</span>
-    <ol>
-      <li><b>Saídas e chegadas sem festa:</b> ao chegar, espere ele se acalmar antes de dar atenção.</li>
-      <li><b>Ausências curtas e crescentes:</b> 10 segundos, 1 minuto, 5 minutos…</li>
-      <li><b>Desarme os sinais de saída:</b> pegue a chave e sente no sofá; calce o tênis e não saia.</li>
-      <li><b>Brinquedo especial</b> recheado que só aparece quando você sai.</li>
-    </ol>
-  </div>
-  <div class="box alerta"><span class="rot">Atenção</span><p>Casos fortes (o cão se machuca, destrói muito ou entra em pânico) precisam de veterinário e profissional de comportamento.</p></div>
-  <div class="rodape"><span>Módulo 3 • Adestramento sem gritos</span><span class="n">16</span></div>
-</section>
-
-<!-- 17. M3 fujão -->
-<section class="page">
-  <div class="topo"><span><b>Módulo 3</b> • Adestramento sem gritos</span><span>Cães</span></div>
-  <h1><span class="tag">Módulo 3 • Emergência</span>Fugiu pelo portão: como recuperar seu cão</h1>
-  <p class="lead">O instinto de todo mundo é correr atrás gritando. Para o cão, isso vira <b>pega-pega</b> ou ameaça — e ele corre mais rápido, muitas vezes em direção à rua.</p>
-  <div class="box passo"><span class="rot">Técnica da corrida ao contrário</span>
-    <ol>
-      <li><b>Não corra atrás.</b> Respire e chame com voz <b>alegre e aguda</b>, nunca brava.</li>
-      <li><b>Chame a atenção:</b> bata palmas, chacoalhe o pacote de petisco ou a chave.</li>
-      <li><b>Vire de costas e corra na direção oposta</b> (ou para dentro de casa), olhando por cima do ombro. O instinto de perseguição faz o cão vir atrás de você.</li>
-      <li>Quando ele se aproximar, <b>agache de lado</b> (postura menos ameaçadora), sem esticar a mão por cima da cabeça dele.</li>
-      <li>Quando ele chegar, faça festa e dê o petisco <b>antes</b> de pegar a coleira. Segure com calma pelo peitoral ou coleira.</li>
-      <li>Se ele for na direção da rua, <b>sente ou deite no chão</b>: a curiosidade costuma trazê-lo até você.</li>
-    </ol>
-  </div>
-  <div class="fotos" style="height:40mm"><img src="img/f08a.jpg" style="object-position:50% 41%" alt="tutor correndo ao contrário, cão indo atrás"><img src="img/f08b.jpg" style="object-position:50% 45%" alt="tutor correndo ao contrário, cão indo atrás"></div>
-  <div class="box nunca"><span class="rot">Nunca Faça Isso</span><p><b>Brigar ou castigar quando ele voltar.</b> Ele vai associar "voltar" a coisa ruim — e da próxima vez não volta.</p></div>
-  <div class="box ouro"><span class="rot">Prevenção</span><p>Treine o "Vem" (página 19), use plaquinha com telefone e microchip, e ensine o cão a <b>sentar e esperar</b> antes de toda porta e portão se abrir.</p></div>
-  <div class="rodape"><span>Módulo 3 • Adestramento sem gritos</span><span class="n">17</span></div>
-</section>
-
-<!-- 18. M3 guia -->
-<section class="page">
-  <div class="topo"><span><b>Módulo 3</b> • Adestramento sem gritos</span><span>Cães</span></div>
-  <h1><span class="tag">Módulo 3</span>Passeio sem puxar a guia</h1>
-  <p class="lead">Por que ele puxa: cães andam naturalmente mais rápido que nós, e <b>puxar funciona</b> — toda vez que ele puxa e você vai junto, o puxão foi recompensado.</p>
-  <div class="box passo"><span class="rot">Método da Árvore</span>
-    <ol>
-      <li>Guia de 1,5 a 2 metros e <b>peitoral</b> (o modelo com argola na frente do peito ajuda muito com cães fortes).</li>
-      <li><b>A guia esticou? Vire "árvore":</b> parado, sem puxar de volta, sem falar.</li>
-      <li>Quando a guia afrouxar (ele olha para você ou volta um passo), diga "isso!" e volte a andar.</li>
-      <li>Recompense a cada poucos passos com guia frouxa — petisco na altura da sua perna.</li>
-      <li><b>Mudança de direção:</b> se ele disparar, vire e ande alegre para o lado oposto.</li>
-      <li><b>Pausas para farejar:</b> é a "internet" do cão. Libere com uma palavra ("pode cheirar!").</li>
-    </ol>
-  </div>
-  <h2>A progressão certa</h2>
-  <table>
-    <tr><th>Semana</th><th>Onde treinar</th></tr>
-    <tr><td>1</td><td>Dentro de casa e no quintal, sem distrações.</td></tr>
-    <tr><td>2</td><td>Calçada da sua rua, em horários calmos.</td></tr>
-    <tr><td>3 em diante</td><td>Lugares movimentados, praças, outros cães à distância.</td></tr>
-  </table>
-  <div class="fotos" style="height:36mm"><img src="img/f16b.jpg" style="object-position:50% 47%" alt="cão andando com guia frouxa"><img src="img/f18b.jpg" style="object-position:50% 40%" alt="cão andando com guia frouxa"></div>
-  <div class="box nunca"><span class="rot">Nunca Faça Isso</span><p>Dar trancos na guia ou usar enforcador e coleira de pinos: podem ferir o pescoço e aumentar o medo e a reatividade.</p></div>
-  <div class="rodape"><span>Módulo 3 • Adestramento sem gritos</span><span class="n">18</span></div>
-</section>
-
-<!-- 19. M3 comandos -->
-<section class="page">
-  <div class="topo"><span><b>Módulo 3</b> • Adestramento sem gritos</span><span>Cães</span></div>
-  <h1><span class="tag">Módulo 3</span>Senta, Fica e Vem em 5 minutos por dia</h1>
-  <div class="fase"><h3><i>SENTA</i></h3>
-    <ol><li>Segure um petisco no focinho do cão e suba devagar por cima da cabeça.</li><li>Ao olhar para cima, o bumbum desce sozinho. Encostou no chão: "isso!" + petisco.</li><li>Depois de 5 a 10 acertos, diga "senta" <b>antes</b> do gesto.</li></ol></div>
-  <div class="fase"><h3><i>FICA</i></h3>
-    <ol><li>Com o cão sentado, mostre a palma da mão e diga "fica".</li><li>Espere 1 segundo, volte e recompense. Aumente <b>um "D" por vez</b>: Duração (segundos), Distância (passos), Distração (barulhos, pessoas).</li><li>Libere sempre com uma palavra ("pode!").</li></ol></div>
-  <div class="fase"><h3><i>VEM</i> — o comando que salva vidas</h3>
-    <ol><li>Em casa, com pouca distração, diga o nome + "vem!" com voz alegre e dê alguns passos para trás.</li><li>Quando ele chegar: festa e o <b>melhor petisco do dia</b>.</li><li>Brinque de "pingue-pongue": duas pessoas chamando alternadamente, cada uma recompensando.</li><li>Aumente a distância e as distrações aos poucos; use guia longa em lugares abertos.</li></ol></div>
-  <div class="box nunca"><span class="rot">Nunca Faça Isso</span><p>Chamar com "vem" para dar bronca, banho ou remédio. O "vem" precisa significar <b>sempre</b> coisa boa.</p></div>
-  <div class="box ouro"><span class="rot">Rotina de 5 minutos</span><p>1 minuto de Senta • 2 minutos de Fica • 2 minutos de Vem. <b>Termine sempre com um acerto.</b></p></div>
-  <div class="rodape"><span>Módulo 3 • Adestramento sem gritos</span><span class="n">19</span></div>
-</section>
-
-<!-- 20. M4 arranhar e derrubar -->
-<section class="page">
-  <div class="topo"><span><b>Módulo 4</b> • Psicologia felina</span><span>Gatos</span></div>
-  <div class="modulo-num">04</div>
-  <h1><span class="tag">Módulo 4 — Psicologia e rotina dos gatos</span>Por que ele arranha o sofá e derruba objetos</h1>
-  <p class="lead">Arranhar não é destruição: <b>é necessidade</b>. O gato arranha para marcar território (há glândulas de cheiro nas patas, e o arranhão também é uma marca visual), para renovar as garras e para alongar o corpo e aliviar estresse.</p>
-  <div class="box passo"><span class="rot">Passo a Passo para salvar o sofá</span>
-    <ol>
-      <li>Coloque um arranhador <b>bem ao lado do sofá</b> — é ali que ele quer marcar.</li>
-      <li>Tenha dois tipos: <b>vertical alto e firme</b> (ele precisa esticar o corpo todo sem o arranhador balançar) e <b>horizontal</b> (de papelão).</li>
-      <li>Deixe o arranhador atraente: erva-do-gato ou matatabi, brinquedo pendurado, petisco em cima.</li>
-      <li>Deixe o sofá desagradável por um tempo: fita dupla-face ou manta lisa nas áreas atacadas.</li>
-      <li>Elogie e recompense quando ele usar o arranhador.</li>
-      <li>Corte só a pontinha das unhas a cada 2 a 3 semanas.</li>
-    </ol>
-  </div>
-  <h2>E derrubar objetos?</h2>
-  <p>Mistura de <b>instinto de caça</b> (testar a "presa" com a pata), curiosidade e <b>pedido de atenção</b>: se toda vez que ele derruba algo você aparece, ele aprendeu o truque.</p>
-  <div class="box ouro"><span class="rot">Dica de Ouro</span><p>Faça <b>2 sessões por dia de 10 a 15 minutos</b> de brincadeira de caça com varinha (perseguir, pular, capturar), terminando com petisco ou refeição. Tire objetos frágeis das prateleiras e não dê plateia ao "show".</p></div>
-  <div class="box nunca"><span class="rot">Nunca Faça Isso</span><p>Retirar as garras (é uma amputação mutilante) ou borrifar água no gato.</p></div>
-  <div class="rodape"><span>Módulo 4 • Psicologia felina</span><span class="n">20</span></div>
-</section>
-
-<!-- 21. M4 caixa de areia -->
-<section class="page">
-  <div class="topo"><span><b>Módulo 4</b> • Psicologia felina</span><span>Gatos</span></div>
-  <h1><span class="tag">Módulo 4</span>A caixa de areia perfeita</h1>
-  <div class="box ouro" style="margin-top:1mm"><span class="rot">A regra N+1</span><p><b>Número de gatos + 1 caixa.</b> Um gato = 2 caixas. Dois gatos = 3 caixas. Casa com andares: uma caixa em cada andar.</p></div>
-  <table>
-    <tr><th>Item</th><th>O ideal</th></tr>
-    <tr><td>Tamanho</td><td>Pelo menos <b>1,5 vez o comprimento do gato</b> (do focinho à base da cauda). Caixas comerciais costumam ser pequenas — uma caixa organizadora grande de plástico funciona muito bem.</td></tr>
-    <tr><td>Areia</td><td><b>Sem perfume</b>, grão fino, que forme torrões. Gatos preferem textura parecida com areia natural.</td></tr>
-    <tr><td>Altura da areia</td><td>Cerca de 3 a 5 cm.</td></tr>
-    <tr><td>Troca de areia</td><td>Misture a nova à antiga aos poucos, durante uma semana.</td></tr>
-    <tr><td>Local</td><td>Tranquilo, fácil de alcançar, <b>longe da comida e da água</b>, longe da máquina de lavar, com rota de fuga (ele não pode se sentir encurralado).</td></tr>
-    <tr><td>Limpeza</td><td>Retire os torrões <b>1 a 2 vezes por dia</b>. Troque toda a areia e lave a caixa com água e sabão neutro a cada 1 a 2 semanas.</td></tr>
-    <tr><td>Gato idoso</td><td>Caixa de borda baixa, perto de onde ele passa mais tempo (artrose dificulta entrar).</td></tr>
-  </table>
-  <div class="fotos" style="height:40mm"><img src="img/f10b.jpg" style="object-position:50% 49%" alt="caixa de areia ideal com medidas"><img src="img/f20d.jpg" style="object-position:50% 45%" alt="caixa de areia ideal com medidas"></div>
-  <div class="box passo"><span class="rot">Teste rápido</span><p>Ofereça duas caixas lado a lado com areias diferentes por uma semana. A que ele usar mais é a preferida dele — não a sua.</p></div>
-  <div class="rodape"><span>Módulo 4 • Psicologia felina</span><span class="n">21</span></div>
-</section>
-
-<!-- 22. M4 4 erros -->
-<section class="page">
-  <div class="topo"><span><b>Módulo 4</b> • Psicologia felina</span><span>Gatos</span></div>
-  <h1><span class="tag">Módulo 4</span>Os 4 erros que fazem o gato urinar fora da caixa</h1>
-  <div class="fase"><h3><i>Erro 1</i> — Caixa suja</h3><p>O olfato do gato é muito mais sensível que o nosso. Para ele, caixa com torrões acumulados é como um banheiro químico entupido. <b>Solução:</b> limpeza 1 a 2 vezes por dia.</p></div>
-  <div class="fase"><h3><i>Erro 2</i> — Cheiros fortes</h3><p>Areia perfumada, desinfetante, água sanitária ou aromatizador perto da caixa afastam o gato. <b>Solução:</b> areia sem perfume e lavagem com sabão neutro.</p></div>
-  <div class="fase"><h3><i>Erro 3</i> — Caixa errada</h3><p>Pequena demais, com tampa que prende o cheiro, borda alta para um gato idoso ou com dor. <b>Solução:</b> caixa grande, aberta e de fácil acesso.</p></div>
-  <div class="fase"><h3><i>Erro 4</i> — Lugar errado ou caixas de menos</h3><p>Perto da comida, em área barulhenta, num canto sem saída, ou uma caixa só para vários gatos (um pode "vigiar" e bloquear o outro). <b>Solução:</b> regra N+1 em lugares diferentes da casa.</p></div>
-  <div class="box alerta"><span class="rot">Nunca ignore</span><p>Xixi fora da caixa, idas frequentes com pouco xixi, sangue na urina ou miar ao urinar podem ser <b>cistite ou cálculo</b>. <b>Gato macho que entra na caixa e não consegue urinar é EMERGÊNCIA:</b> vá ao veterinário imediatamente — a obstrução urinária pode matar em pouco tempo.</p></div>
-  <div class="box ouro"><span class="rot">Dica de Ouro</span><p>Limpe os acidentes com <b>limpador enzimático</b>: se o cheiro ficar, o gato volta a marcar o mesmo lugar.</p></div>
-  <div class="rodape"><span>Módulo 4 • Psicologia felina</span><span class="n">22</span></div>
-</section>
-
-<!-- 23. M4 hidratação -->
-<section class="page">
-  <div class="topo"><span><b>Módulo 4</b> • Psicologia felina</span><span>Gatos</span></div>
-  <h1><span class="tag">Módulo 4</span>Hidratação e saúde preventiva</h1>
-  <p class="lead">O ancestral do gato vivia no deserto e tirava quase toda a água das presas. Por isso, a sede dele <b>"demora a avisar"</b>. E, por instinto, ele tende a evitar água perto da comida — na natureza, água perto da presa podia estar contaminada.</p>
-  <p>Gatos que bebem pouco têm mais risco de <b>problemas urinários e renais</b> — uma das grandes preocupações de saúde em gatos adultos e idosos.</p>
-  <div class="box passo"><span class="rot">5 truques para ele beber mais água</span>
-    <ol>
-      <li><b>Separe a água da comida:</b> potes em cantos ou cômodos diferentes.</li>
-      <li><b>Vários potes pela casa</b>, sempre longe da caixa de areia.</li>
-      <li><b>Potes largos e rasos</b> (cerâmica, vidro ou inox) cheios até a borda, sem encostar nos bigodes.</li>
-      <li><b>Fonte de água:</b> muitos gatos preferem água corrente. Lave a fonte e troque o filtro com frequência.</li>
-      <li><b>Alimento úmido</b> (sachê ou patê) todos os dias, ou um pouco de água morna no alimento úmido.</li>
-    </ol>
-  </div>
-  <div class="fotos" style="height:36mm"><img src="img/f20f.jpg" style="object-position:50% 25%" alt="gato bebendo na fonte"><img src="img/f20c.jpg" style="object-position:50% 50%" alt="gato bebendo na fonte"></div>
-  <h2>Saúde preventiva</h2>
-  <ul>
-    <li>Consulta veterinária ao menos <b>1 vez por ano</b> (a cada 6 meses para gatos idosos).</li>
-    <li>Vacinas e vermífugo em dia; antipulgas conforme orientação.</li>
-    <li>Exames de sangue e urina periódicos a partir da meia-idade; controle de peso.</li>
-  </ul>
-  <div class="box ouro"><span class="rot">Dica de Ouro</span><p>Troque a água <b>pelo menos 1 vez por dia</b>. Gatos são exigentes com água "velha".</p></div>
-  <div class="rodape"><span>Módulo 4 • Psicologia felina</span><span class="n">23</span></div>
-</section>
-
-<!-- 24. M4 gatificação -->
-<section class="page">
-  <div class="topo"><span><b>Módulo 4</b> • Psicologia felina</span><span>Gatos</span></div>
-  <h1><span class="tag">Módulo 4</span>Enriquecimento ambiental: gatificação barata</h1>
-  <p class="lead">Gatos vivem em <b>três dimensões</b>: o chão é só uma parte do território. Ambiente pobre causa tédio, estresse, obesidade e comportamentos "problema".</p>
-  <div class="box passo"><span class="rot">Gatificação com pouco dinheiro</span>
-    <ul>
-      <li><b>Rotas no alto:</b> prateleiras firmes em escada na parede, topo do guarda-roupa liberado, nichos.</li>
-      <li><b>Esconderijos:</b> caixas de papelão viradas de lado, túneis, cama dentro do armário.</li>
-      <li><b>Mirante na janela</b> — sempre com <b>tela de proteção</b>: quedas de apartamento são muito comuns.</li>
-      <li><b>Caça da comida:</b> bolinhas que liberam ração, rolos de papel com petisco dentro, ração escondida em caixa de ovos.</li>
-      <li><b>Rodízio de brinquedos:</b> guarde metade e troque a cada poucos dias.</li>
-      <li><b>Arranhadores</b> em vários pontos, inclusive perto da porta de entrada.</li>
-      <li><b>Vaso de grama para gatos</b> (trigo ou alpiste).</li>
-    </ul>
-  </div>
-  <div class="fotos" style="height:42mm"><img src="img/f22a.jpg" style="object-position:50% 45%" alt="parede gatificada com prateleiras"><img src="img/f22b.jpg" style="object-position:50% 45%" alt="parede gatificada com prateleiras"></div>
-  <div class="box ouro"><span class="rot">Dica de Ouro</span><p>A brincadeira deve imitar a <b>caça completa</b>: espreitar, perseguir, saltar, capturar e depois comer. Termine com um petisco para o gato "fechar o ciclo" e relaxar.</p></div>
-  <div class="box passo"><span class="rot">Os 5 recursos separados</span><p>Comida • Água • Caixa de areia • Cama • Arranhador — cada um no seu lugar. Em casas com mais gatos, cada um precisa ter acesso sem passar pelo outro.</p></div>
-  <div class="rodape"><span>Módulo 4 • Psicologia felina</span><span class="n">24</span></div>
-</section>
-
-<!-- 25. M4 novo pet -->
-<section class="page">
-  <div class="topo"><span><b>Módulo 4</b> • Psicologia felina</span><span>Gatos</span></div>
-  <h1><span class="tag">Módulo 4</span>Como apresentar um novo pet sem brigas</h1>
-  <p class="lead">A pressa é a maior causa de briga. Gatos são territoriais e precisam conhecer o novo morador primeiro <b>pelo cheiro</b>. A apresentação pode levar de 2 a 4 semanas — ou mais.</p>
-  <div class="box passo"><span class="rot">Apresentação em 5 fases</span>
-    <ol>
-      <li><b>Quarto base:</b> o novo pet fica num cômodo fechado com tudo o que precisa (caixa, água, comida, cama, esconderijo) por alguns dias.</li>
-      <li><b>Troca de cheiros:</b> esfregue um paninho nas bochechas de um e deixe perto da comida do outro; troque cobertas e brinquedos.</li>
-      <li><b>Refeições junto à porta:</b> alimente cada um de um lado da porta fechada, aproximando os potes aos poucos.</li>
-      <li><b>Contato visual:</b> portão de bebê ou porta entreaberta com tela; sessões curtas com petiscos e brincadeira.</li>
-      <li><b>Encontros supervisionados:</b> curtos, terminando sempre bem; aumente o tempo aos poucos.</li>
-    </ol>
-  </div>
-  <div class="box alerta"><span class="rot">Sinais para voltar uma etapa</span><p>Rosnado, chiado, orelhas para trás, cauda inflada, perseguição, ou um dos dois deixando de comer ou de usar a caixa.</p></div>
-  <h2>Cão + gato</h2>
-  <p>Nos primeiros encontros, o cão fica <b>na guia</b> e já deve saber "senta" e "fica". O gato precisa <b>sempre</b> ter rotas de fuga no alto, onde o cão não alcança.</p>
-  <div class="box nunca"><span class="rot">Nunca Faça Isso</span><p>Colocar os dois juntos "para se resolverem" ou segurar o gato no colo na frente do novo animal.</p></div>
-  <div class="rodape"><span>Módulo 4 • Psicologia felina</span><span class="n">25</span></div>
-</section>
-
-<!-- 26. M4 sinais de dor -->
-<section class="page">
-  <div class="topo"><span><b>Módulo 4</b> • Psicologia felina</span><span>Gatos</span></div>
-  <h1><span class="tag">Módulo 4</span>Sinais silenciosos de estresse ou dor no gato</h1>
-  <p class="lead">Gatos escondem dor muito bem — na natureza, mostrar fraqueza atraía predadores. O tutor precisa reparar nas <b>pequenas mudanças</b>.</p>
-  <div class="duas">
-    <div><h2>Comportamento</h2><ul><li>Esconde-se mais que o normal.</li><li>Deixa de receber você na porta.</li><li>Agressividade nova ao ser tocado em alguma parte.</li><li>Miados diferentes, principalmente à noite.</li></ul></div>
-    <div><h2>Corpo e pelo</h2><ul><li>Para de se lamber (pelo oleoso, embolado).</li><li>Ou lambe demais uma região até falhar o pelo.</li><li>Postura encolhida, cabeça baixa, olhos semicerrados por muito tempo.</li></ul></div>
-    <div><h2>Rotina</h2><ul><li>Come menos ou bebe muito mais água.</li><li>Xixi ou cocô fora da caixa.</li><li>Deixa de pular em lugares altos (comum na artrose de gatos idosos).</li></ul></div>
-    <div><h2>Rosto</h2><ul><li>Orelhas afastadas para os lados.</li><li>Focinho e bigodes tensos.</li><li>Veterinários usam uma escala de expressão facial para medir dor em gatos.</li></ul></div>
-  </div>
-  <div class="box alerta"><span class="rot">Emergência — veterinário imediatamente</span>
-    <ul><li>Gato sem comer por mais de 24 horas.</li><li>Macho tentando urinar sem conseguir.</li><li>Respiração pela boca ou com esforço.</li><li>Vômitos repetidos ou apatia intensa.</li></ul>
-  </div>
-  <div class="box ouro"><span class="rot">Dica de Ouro</span><p>Anote todo mês o <b>peso, o apetite e o comportamento</b> e tire uma foto. Pequenas mudanças ao longo do tempo aparecem rápido no seu registro.</p></div>
-  <div class="rodape"><span>Módulo 4 • Psicologia felina</span><span class="n">26</span></div>
-</section>
-
-<!-- 27. M5 cães -->
-<section class="page">
-  <div class="topo"><span><b>Módulo 5</b> • Checklists de bolso</span><span>Cães</span></div>
-  <div class="modulo-num">05</div>
-  <h1><span class="tag">Módulo 5 — Checklists de bolso</span>Tutor de cães: 5 hábitos de ouro</h1>
-  <p class="lead">Imprima, cole na geladeira ou salve no celular. Marque todo dia.</p>
-  <ul class="check">
-    <li><b>1. Exercício + faro.</b> Pelo menos um passeio com tempo livre para farejar, ou atividade de faro em casa.<div class="semana"><span>Seg</span><span>Ter</span><span>Qua</span><span>Qui</span><span>Sex</span><span>Sáb</span><span>Dom</span></div></li>
-    <li><b>2. 5 minutos de treino.</b> Um comando ou truque, terminando sempre com um acerto.<div class="semana"><span>Seg</span><span>Ter</span><span>Qua</span><span>Qui</span><span>Sex</span><span>Sáb</span><span>Dom</span></div></li>
-    <li><b>3. Comida, água e horários.</b> Água fresca o dia todo, refeições em horários fixos, petiscos contados no total do dia.<div class="semana"><span>Seg</span><span>Ter</span><span>Qua</span><span>Qui</span><span>Sex</span><span>Sáb</span><span>Dom</span></div></li>
-    <li><b>4. Olhar de saúde.</b> Olhos, ouvidos, pele, fezes, xixi e apetite normais? Alguma coceira, ferida ou manqueira?<div class="semana"><span>Seg</span><span>Ter</span><span>Qua</span><span>Qui</span><span>Sex</span><span>Sáb</span><span>Dom</span></div></li>
-    <li><b>5. Vínculo e calma.</b> Carinho do jeito que <b>ele</b> gosta, sem gritos nem castigos, com saídas e chegadas tranquilas.<div class="semana"><span>Seg</span><span>Ter</span><span>Qua</span><span>Qui</span><span>Sex</span><span>Sáb</span><span>Dom</span></div></li>
-  </ul>
-  <div class="box passo"><span class="rot">Todo mês</span><p>Escovar os dentes várias vezes por semana • cortar as unhas • conferir antipulgas e carrapaticida • conferir a plaquinha de identificação • pesar o cão.</p></div>
-  <div class="rodape"><span>Módulo 5 • Checklists de bolso</span><span class="n">27</span></div>
-</section>
-
-<!-- 28. M5 gatos -->
-<section class="page">
-  <div class="topo"><span><b>Módulo 5</b> • Checklists de bolso</span><span>Gatos</span></div>
-  <h1><span class="tag">Módulo 5</span>Tutor de gatos: 5 hábitos de ouro</h1>
-  <p class="lead">Imprima, cole na geladeira ou salve no celular. Marque todo dia.</p>
-  <ul class="check">
-    <li><b>1. Caixa de areia limpa.</b> Torrões retirados 1 a 2 vezes por dia; observe a quantidade e o aspecto do xixi e do cocô.<div class="semana"><span>Seg</span><span>Ter</span><span>Qua</span><span>Qui</span><span>Sex</span><span>Sáb</span><span>Dom</span></div></li>
-    <li><b>2. Água em vários pontos.</b> Trocada, longe da comida; fonte limpa.<div class="semana"><span>Seg</span><span>Ter</span><span>Qua</span><span>Qui</span><span>Sex</span><span>Sáb</span><span>Dom</span></div></li>
-    <li><b>3. Caça e brincadeira.</b> 2 sessões de 10 a 15 minutos com varinha, terminando com petisco ou refeição.<div class="semana"><span>Seg</span><span>Ter</span><span>Qua</span><span>Qui</span><span>Sex</span><span>Sáb</span><span>Dom</span></div></li>
-    <li><b>4. Olhar de saúde.</b> Apetite, sede, pelagem, se está pulando normalmente e se está se escondendo.<div class="semana"><span>Seg</span><span>Ter</span><span>Qua</span><span>Qui</span><span>Sex</span><span>Sáb</span><span>Dom</span></div></li>
-    <li><b>5. Território em paz.</b> Arranhadores, esconderijos e lugares altos disponíveis; respeitar quando ele quer ficar sozinho; telas nas janelas.<div class="semana"><span>Seg</span><span>Ter</span><span>Qua</span><span>Qui</span><span>Sex</span><span>Sáb</span><span>Dom</span></div></li>
-  </ul>
-  <div class="box passo"><span class="rot">Todo mês</span><p>Cortar a pontinha das unhas • escovar o pelo • pesar o gato • conferir antipulgas e vermífugo • checar as telas de proteção.</p></div>
-  <div class="rodape"><span>Módulo 5 • Checklists de bolso</span><span class="n">28</span></div>
-</section>
-
-<!-- 29. ENCERRAMENTO -->
-<section class="page final">
-  <div class="logo-p"><img src="img/avatar-canal.png" alt=""></div>
-  <h1 style="text-align:center"><span class="tag">Encerramento</span>O vínculo é o melhor adestramento</h1>
-  <p style="text-align:center;font-size:11.5pt;margin:3mm 0 5mm">Parabéns por chegar até aqui. Agora você enxerga seu pet <b>por dentro</b>: cada latido, cada arranhão, cada piscada lenta tem um motivo — e você sabe responder com paciência, ciência e carinho.</p>
-  <ul style="font-size:11pt">
-    <li><b>Pouco e sempre</b> vence muito e de vez em quando.</li>
-    <li><b>Recompensa ensina;</b> castigo só ensina medo.</li>
-    <li><b>Todo pet tem o seu tempo.</b> Compare o seu pet com ele mesmo de ontem, não com o vídeo da internet.</li>
-  </ul>
-  <p style="text-align:center;margin-top:5mm;font-size:11pt">Obrigado por fazer parte da comunidade <b>Raio-X Animal</b>. Conte nos comentários do canal qual mudança aconteceu na sua casa!</p>
-  <div class="aviso"><b>Aviso de responsabilidade:</b> este material é educativo e trata de comportamento animal. Ele não substitui a consulta, o diagnóstico nem o tratamento feitos por médico-veterinário. Mudanças bruscas de comportamento podem ter causa médica. Medicamentos, incluindo calmantes, só devem ser usados com prescrição veterinária. Em caso de dor, doença ou emergência, procure um veterinário imediatamente.</div>
-  <div class="rodape"><span>Edição Oficial • Canal Raio-X Animal</span><span class="n">29</span></div>
-</section>
-
+<script>
+document.getElementById('ano').textContent=new Date().getFullYear();
+var barra=document.getElementById('barra'),oferta=document.getElementById('oferta');
+function ver(){
+  document.querySelectorAll('.surge:not(.vis)').forEach(function(el){if(el.getBoundingClientRect().top<innerHeight*.92)el.classList.add('vis')});
+  var o=oferta.getBoundingClientRect();barra.classList.toggle('on',scrollY>520&&!(o.top<innerHeight&&o.bottom>0));
+}
+addEventListener('scroll',ver,{passive:true});addEventListener('resize',ver);addEventListener('load',ver);ver();
+</script>
 </body>
 </html>
