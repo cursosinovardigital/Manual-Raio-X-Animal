@@ -7,7 +7,7 @@
 <meta name="description" content="Baixe grátis o guia do canal Raio-X Animal: 10 cuidados práticos para cães e gatos contra calor, escorpiões, plantas e alimentos tóxicos e sinais escondidos de dor.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Guia grátis: 10 Dicas Essenciais Para Proteger Seu Pet">
-<meta property="og:description" content="O guia em PDF do canal Raio-X Animal. Baixe agora, sem cadastro.">
+<meta property="og:description" content="O guia em PDF do canal Raio-X Animal. Receba grátis agora.">
 <meta property="og:image" content="https://cursosinovardigital.github.io/Manual-Raio-X-Animal/assets/guia-capa.jpg">
 <meta name="theme-color" content="#FAFAF8">
 <link rel="icon" href="avatar.jpg">
@@ -44,6 +44,24 @@
 .temas span{color:var(--cinza);font-size:.92rem}
 .repetir{margin-top:32px}
 
+/* captura de leads */
+.captura{display:grid;gap:12px;max-width:420px;scroll-margin-top:24px}
+.captura-tit{font-weight:700;color:var(--tinta);font-size:.98rem}
+.captura label{display:grid;gap:5px}
+.captura label span{font-size:.8rem;font-weight:700;letter-spacing:.02em;color:var(--cinza)}
+.captura input{font:inherit;font-size:1rem;width:100%;min-height:52px;padding:12px 14px;border:1.5px solid #D4D4CF;border-radius:10px;background:#fff;color:var(--tinta);transition:border-color .15s,box-shadow .15s}
+.captura input::placeholder{color:#A1A1AA}
+.captura input:focus{outline:none;border-color:var(--petroleo);box-shadow:0 0 0 3px rgba(15,61,62,.15)}
+.captura input[aria-invalid=true]{border-color:#B91C1C}
+.captura .btn{margin-top:4px;border:0;cursor:pointer;font-family:inherit}
+.captura .btn[disabled]{opacity:.7;cursor:wait}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.erro-form{color:#B91C1C;font-size:.9rem;font-weight:600}
+.consent{font-size:.76rem;line-height:1.45;color:var(--cinza)}
+.liberado{max-width:420px}
+.liberado .ok{margin-bottom:14px;padding:12px 14px;border-left:4px solid var(--petroleo);background:var(--petroleo-claro);border-radius:0 10px 10px 0;font-size:.95rem}
+.liberado .ok b{color:var(--petroleo);display:block}
+
 @media(min-width:820px){
   .hero{padding:56px 0 80px}
   .hero .grade{grid-template-columns:1.25fr .75fr;gap:56px}
@@ -69,11 +87,28 @@
         <span class="rotulo">Guia gratuito em PDF</span>
         <h1>Seu guia está pronto: <em>10 dicas essenciais</em> para proteger seu pet todos os dias</h1>
         <p class="lead">Cuidados práticos para cães e gatos contra calor, escorpiões, plantas e alimentos tóxicos e os sinais de dor que quase ninguém percebe.</p>
-        <a class="btn ambar" href="guia-10-dicas-pets.pdf" download="guia-10-dicas-pets.pdf" id="baixar">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 19h14"/></svg>
-          Baixar o guia grátis (PDF)
-        </a>
-        <div class="microcopy"><span>Sem cadastro</span><span>13 páginas</span><span>Feito para ler no celular</span></div>
+        <form class="captura" id="baixar" novalidate>
+          <p class="captura-tit">Preencha para liberar o download na hora:</p>
+          <label><span>Seu melhor e-mail</span>
+            <input type="email" name="email" autocomplete="email" inputmode="email" placeholder="voce@email.com" required></label>
+          <label><span>Seu WhatsApp</span>
+            <input type="tel" name="whatsapp" autocomplete="tel-national" inputmode="numeric" placeholder="(11) 91234-5678" required></label>
+          <input type="text" name="site" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <p class="erro-form" role="alert" hidden></p>
+          <button class="btn ambar" type="submit">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 19h14"/></svg>
+            <span class="txt">Quero o guia grátis (PDF)</span>
+          </button>
+          <p class="consent">Ao continuar, você aceita receber conteúdos e ofertas do Raio-X Animal por e-mail e WhatsApp. Sem spam, e você pode sair quando quiser.</p>
+        </form>
+        <div class="liberado" id="liberado" hidden>
+          <p class="ok"><b>Pronto! Seu guia está liberado.</b> Se o download não começar sozinho, toque no botão.</p>
+          <a class="btn ambar" href="guia-10-dicas-pets.pdf" download="guia-10-dicas-pets.pdf" id="link-pdf">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 19h14"/></svg>
+            Baixar o guia (PDF)
+          </a>
+        </div>
+        <div class="microcopy"><span>Grátis</span><span>13 páginas</span><span>Feito para ler no celular</span></div>
       </div>
       <a class="capa-guia" href="guia-10-dicas-pets.pdf" target="_blank" rel="noopener" aria-label="Abrir o guia em PDF">
         <span class="tag">Grátis</span>
@@ -130,9 +165,9 @@
         <li><span class="n">09</span><div><b>Hidratação</b><span>Como fazer o gato beber mais água</span></div></li>
         <li><span class="n">10</span><div><b>Plano de emergência</b><span>O que deixar pronto antes de precisar</span></div></li>
       </ol>
-      <a class="btn ambar repetir" href="guia-10-dicas-pets.pdf" download="guia-10-dicas-pets.pdf">
+      <a class="btn ambar repetir" href="#baixar">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 19h14"/></svg>
-        Baixar o guia grátis (PDF)
+        Quero o guia grátis (PDF)
       </a>
     </div>
   </section>
@@ -145,6 +180,54 @@
   </div>
 </footer>
 
-<script>document.getElementById('ano').textContent=new Date().getFullYear();</script>
+<script>
+document.getElementById('ano').textContent=new Date().getFullYear();
+(function(){
+  var SUPABASE_URL='https://onsbuazkqfehkudhladt.supabase.co', SUPABASE_KEY='sb_publishable_Vze69O6P_foK969AdHql7g_2xfL9mVy' /* chave pública: só permite cadastrar lead */, PDF='guia-10-dicas-pets.pdf';
+  var form=document.getElementById('baixar'), lib=document.getElementById('liberado'), erro=form.querySelector('.erro-form');
+  var email=form.email, zap=form.whatsapp, btn=form.querySelector('button'), txt=btn.querySelector('.txt');
+  var CHAVE='rxa_guia_liberado';
+  function salvo(){try{return localStorage.getItem(CHAVE)==='1'}catch(e){return false}}
+  function liberar(baixar){
+    form.hidden=true;lib.hidden=false;
+    try{localStorage.setItem(CHAVE,'1')}catch(e){}
+    document.querySelectorAll('a.repetir').forEach(function(a){a.href=PDF;a.setAttribute('download',PDF)});
+    if(baixar){var a=document.getElementById('link-pdf');setTimeout(function(){a.click()},150)}
+  }
+  if(salvo())liberar(false);
+
+  // máscara do WhatsApp: (11) 91234-5678
+  zap.addEventListener('input',function(){
+    var d=zap.value.replace(/\D/g,'').replace(/^55(?=\d{10,11}$)/,'').slice(0,11),o=d;
+    if(d.length>2)o='('+d.slice(0,2)+') '+d.slice(2);
+    if(d.length>6)o='('+d.slice(0,2)+') '+d.slice(2,d.length-4)+'-'+d.slice(-4);
+    zap.value=o;zap.removeAttribute('aria-invalid');
+  });
+  email.addEventListener('input',function(){email.removeAttribute('aria-invalid')});
+
+  function msg(t,campo){erro.textContent=t;erro.hidden=!t;if(campo){campo.setAttribute('aria-invalid','true');campo.focus()}}
+  function utm(k){try{return new URLSearchParams(location.search).get(k)}catch(e){return null}}
+
+  form.addEventListener('submit',function(ev){
+    ev.preventDefault();msg('');
+    if(form.site.value)return; // robô
+    var e=email.value.trim().toLowerCase(), d=zap.value.replace(/\D/g,'');
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(e))return msg('Confira o seu e-mail.',email);
+    if(!/^[1-9]{2}9?\d{8}$/.test(d))return msg('Confira o seu WhatsApp com DDD.',zap);
+    btn.disabled=true;txt.textContent='Liberando o seu guia…';
+    var corpo={email:e,whatsapp:'55'+d,origem:'guia-10-dicas',utm_source:utm('utm_source'),utm_medium:utm('utm_medium'),utm_campaign:utm('utm_campaign'),pagina:location.pathname,consentimento:true};
+    var ctrl=window.AbortController?new AbortController():null, t=setTimeout(function(){ctrl&&ctrl.abort()},8000);
+    fetch(SUPABASE_URL+'/rest/v1/leads',{method:'POST',headers:{'apikey':SUPABASE_KEY,'Content-Type':'application/json','Prefer':'return=minimal'},body:JSON.stringify(corpo),signal:ctrl?ctrl.signal:undefined})
+      .then(function(r){
+        // 201 = salvo; 409 = e-mail já cadastrado (libera do mesmo jeito)
+        if(!r.ok&&r.status!==409)throw new Error(r.status);
+        liberar(true);
+      })
+      // se o Supabase falhar, não travamos a pessoa: o guia é liberado mesmo assim
+      .catch(function(){liberar(true)})
+      .then(function(){clearTimeout(t)});
+  });
+})();
+</script>
 </body>
 </html>
